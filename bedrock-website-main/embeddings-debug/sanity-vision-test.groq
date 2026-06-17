@@ -1,0 +1,37 @@
+// Test Query 1: Check what the current projection returns for Technology solutionCategory
+// Paste this in Sanity Vision to see the current structure
+
+*[_type == "solutionCategory" && slug.current == "technology"][0] {
+  _id,
+  _type,
+  title,
+  "currentProjectionResult": {
+    "integrationShowcaseText": pageBuilder[_type == "integrationShowcase"] {
+      "categories": categories[] {
+        id,
+        label
+      },
+      "integrations": integrations[] {
+        title,
+        description,
+        category
+      }
+    }
+  },
+  "simplifiedText": array::join(pageBuilder[].integrations[].title, " "),
+  "databricksCheck": select(
+    "Databricks" in pageBuilder[].integrations[].title => "✅ FOUND",
+    "❌ NOT FOUND"
+  )
+}
+
+// Test Query 2: Compare {..} vs optimized projection
+// Run this second to see the difference
+
+*[_type == "solutionCategory" && slug.current == "technology"][0] {
+  "spreadOperator": {...},
+  "flattenedText":
+    title + " " +
+    array::join(pageBuilder[].integrations[].title, " ") + " " +
+    array::join(pageBuilder[].integrations[].description, " ")
+}

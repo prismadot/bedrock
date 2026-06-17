@@ -1,0 +1,1 @@
+export { ResourceCategoryNavigation } from "./resource-type-filter";

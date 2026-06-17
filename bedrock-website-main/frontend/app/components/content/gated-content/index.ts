@@ -1,0 +1,1 @@
+export { GatedContent } from "./gated-content";

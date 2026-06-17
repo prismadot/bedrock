@@ -1,0 +1,48 @@
+{
+  "name": "studio",
+  "private": true,
+  "version": "1.0.0",
+  "main": "package.json",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "sanity dev",
+    "start": "sanity start",
+    "prebuild": "npm run extract-types",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "deploy:staging": "SANITY_STUDIO_PROJECT_ID=dlhsngeu SANITY_STUDIO_DATASET=staging SANITY_STUDIO_PREVIEW_URL=https://staging.bedrockdata.ai SANITY_STUDIO_STUDIO_HOST=bedrock-staging sanity deploy -y",
+    "deploy:production": "SANITY_STUDIO_PROJECT_ID=dlhsngeu SANITY_STUDIO_DATASET=production SANITY_STUDIO_PREVIEW_URL=https://bedrockdata.ai SANITY_STUDIO_STUDIO_HOST=bedrock-production sanity deploy -y",
+    "extract-types": "sanity schema extract --enforce-required-fields"
+  },
+  "keywords": [
+    "sanity"
+  ],
+  "dependencies": {
+    "@sanity/assist": "^4.4.7",
+    "@sanity/embeddings-index-ui": "^2.1.0",
+    "@sanity/icons": "^3.7.0",
+    "@sanity/vision": "^4.22.0",
+    "date-fns": "^3.6.0",
+    "pluralize-esm": "^9.0.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "rxjs": "^7.8.1",
+    "sanity": "^4.22.0",
+    "sanity-plugin-asset-source-unsplash": "^3.0.1",
+    "sanity-plugin-hotspot-array": "^3.0.1",
+    "styled-components": "^6.1.15"
+  },
+  "devDependencies": {
+    "@sanity/eslint-config-studio": "^5.0.2",
+    "@types/react": "^18.3.12",
+    "eslint": "^9.9.0",
+    "prettier": "^3.3.3",
+    "typescript": "^5.6.3"
+  },
+  "prettier": {
+    "semi": false,
+    "printWidth": 100,
+    "bracketSpacing": false,
+    "singleQuote": true
+  }
+}

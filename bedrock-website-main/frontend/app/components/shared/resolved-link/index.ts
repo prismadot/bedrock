@@ -1,0 +1,1 @@
+export { default as ResolvedLink } from "./resolved-link";

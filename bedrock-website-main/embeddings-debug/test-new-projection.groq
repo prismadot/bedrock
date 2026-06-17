@@ -1,0 +1,21 @@
+// Test the new projection on a single solutionCategory document
+// This will verify if the projection syntax is valid
+
+*[_type == "solutionCategory" && slug.current == "technology"][0] {
+  _id,
+  _type,
+  "title": select(
+    _type == "page" => name,
+    _type == "solution" => title,
+    _type == "solutionCategory" => title,
+    _type in ["article", "collateral", "caseStudy", "whitepaper", "ebook", "webinar", "event"] => title
+  ),
+  "slug": slug.current,
+  "searchableContent": select(
+    _type in ["page", "solution", "solutionCategory"] =>
+      coalesce(title, name, "") + " " +
+      array::join(pageBuilder[].integrations[].title, " ") + " " +
+      array::join(pageBuilder[].integrations[].description, " "),
+    ""
+  )
+}

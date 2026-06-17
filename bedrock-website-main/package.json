@@ -1,0 +1,38 @@
+{
+  "name": "bedrock",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "",
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:*",
+    "dev:next": "npm run dev --workspace=frontend",
+    "dev:studio": "npm run dev --workspace=studio",
+    "studio:deploy:staging": "npm run deploy:staging --workspace=studio",
+    "studio:deploy:production": "npm run deploy:production --workspace=studio",
+    "import-sample-data": "cd studio && sanity dataset import sample-data.tar.gz --replace",
+    "export-urls": "cd frontend && node scripts/export-urls.js"
+  },
+  "keywords": [
+    "Sanity",
+    "Next.js",
+    "Headless CMS",
+    "Visual Editing",
+    "Live Content API (LCAPI)",
+    "Real-time"
+  ],
+  "homepage": "",
+  "workspaces": [
+    "studio",
+    "frontend"
+  ],
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.5.0"
+  },
+  "resolutions": {
+    "@sanity/export": "^6.1.0"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}

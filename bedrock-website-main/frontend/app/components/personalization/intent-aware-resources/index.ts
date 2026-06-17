@@ -1,0 +1,1 @@
+export { IntentAwareResources } from "./intent-aware-resources";

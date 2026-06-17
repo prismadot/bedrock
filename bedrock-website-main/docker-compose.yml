@@ -1,0 +1,45 @@
+services:
+  frontend:
+    container_name: bedrock-frontend
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: development
+      NEXT_PUBLIC_SANITY_PROJECT_ID: ${NEXT_PUBLIC_SANITY_PROJECT_ID:-dlhsngeu}
+      NEXT_PUBLIC_SANITY_DATASET: ${NEXT_PUBLIC_SANITY_DATASET:-production}
+      NEXT_PUBLIC_SANITY_API_VERSION: ${NEXT_PUBLIC_SANITY_API_VERSION:-2024-10-28}
+      NEXT_PUBLIC_SANITY_STUDIO_URL: ${NEXT_PUBLIC_SANITY_STUDIO_URL:-http://localhost:3333}
+      NEXT_PUBLIC_VERCEL_ENV: ${NEXT_PUBLIC_VERCEL_ENV:-development}
+    volumes:
+      - ./frontend:/app/frontend
+      - ./studio:/app/studio
+      - /app/node_modules
+      - /app/frontend/node_modules
+      - /app/studio/node_modules
+      - /app/frontend/.next
+    depends_on:
+      - studio
+    restart: unless-stopped
+
+  studio:
+    container_name: bedrock-studio
+    build:
+      context: .
+      dockerfile: studio/Dockerfile
+    ports:
+      - "3333:3333"
+    environment:
+      NODE_ENV: development
+      SANITY_STUDIO_PROJECT_ID: ${SANITY_STUDIO_PROJECT_ID:-dlhsngeu}
+      SANITY_STUDIO_DATASET: ${SANITY_STUDIO_DATASET:-production}
+      SANITY_STUDIO_PREVIEW_URL: ${SANITY_STUDIO_PREVIEW_URL:-http://localhost:3000}
+      NEXT_PUBLIC_SANITY_PROJECT_ID: ${NEXT_PUBLIC_SANITY_PROJECT_ID:-dlhsngeu}
+      NEXT_PUBLIC_SANITY_DATASET: ${NEXT_PUBLIC_SANITY_DATASET:-production}
+    volumes:
+      - ./studio:/app/studio
+      - /app/node_modules
+      - /app/studio/node_modules
+    restart: unless-stopped

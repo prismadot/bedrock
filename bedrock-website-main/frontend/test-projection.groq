@@ -1,0 +1,16 @@
+*[_type == "solutionCategory" && slug.current == "technology"][0] {
+  _id,
+  _type,
+  title,
+  "integrationShowcaseText": pageBuilder[_type == "integrationShowcase"] {
+    "categories": categories[] {
+      id,
+      label
+    },
+    "integrations": integrations[] {
+      title,
+      description,
+      category
+    }
+  }
+}

@@ -1,0 +1,1 @@
+export { IntentBasedResources } from "./intent-based-resources";

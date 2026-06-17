@@ -1,0 +1,219 @@
+// FIXED VERSION - Handles null values properly
+// The issue was that concatenating null values makes the entire result null
+
+*[_type == "solutionCategory" && slug.current == "technology"][0] {
+  _id,
+  _type,
+  "title": select(
+    _type == "page" => name,
+    _type == "solution" => title,
+    _type == "solutionCategory" => title,
+    _type in ["article", "collateral", "caseStudy", "whitepaper", "ebook", "webinar", "event"] => title
+  ),
+  "slug": slug.current,
+  "searchableContent":
+    coalesce(title, name, "") + " " +
+    coalesce(description, "") + " " +
+    coalesce(metadata.title, "") + " " +
+    coalesce(metadata.description, "") + " " +
+    coalesce(aiSummary, "") + " " +
+
+    // INTEGRATIONS - This is the critical part for Databricks!
+    coalesce(array::join(pageBuilder[].integrations[].title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].integrations[].description, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].integrations[].category, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].categories[].label, " "), "") + " " +
+
+    // HERO & TEXT
+    coalesce(array::join(pageBuilder[].heading, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].subHeading, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].description, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].eyebrow, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].tagline, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].text, " "), "") + " " +
+
+    // CTA & BUTTONS
+    coalesce(array::join(pageBuilder[].ctaText, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].buttonText, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].buttonHeading, " "), "") + " " +
+
+    // LABELS
+    coalesce(array::join(pageBuilder[].label, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].labelText, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].name, " "), "") + " " +
+
+    // FEATURES
+    coalesce(array::join(pageBuilder[].features[].title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].features[].description, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].features[].eyebrow, " "), "") + " " +
+
+    // BENEFITS
+    coalesce(array::join(pageBuilder[].benefits[].title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].benefits[].description, " "), "") + " " +
+
+    // ITEMS & CARDS
+    coalesce(array::join(pageBuilder[].items[].title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].items[].description, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].cards[].title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].cards[].description, " "), "") + " " +
+
+    // SOLUTIONS
+    coalesce(array::join(pageBuilder[].solutions[].title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].solutions[].description, " "), "") + " " +
+
+    // TABS
+    coalesce(array::join(pageBuilder[].tabs[].label, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].tabs[].cards[].title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].tabs[].cards[].description, " "), "") + " " +
+
+    // STATISTICS
+    coalesce(array::join(pageBuilder[].statistics[].description, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].statistics[].percentage, " "), "") + " " +
+
+    // TESTIMONIALS
+    coalesce(array::join(pageBuilder[].testimonials[]->quote, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].testimonials[]->authorName, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].testimonials[]->authorTitle, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].testimonials[]->authorCompany, " "), "") + " " +
+
+    // FAQ
+    coalesce(array::join(pageBuilder[].faqs[].question, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].faqs[].answer, " "), "") + " " +
+
+    // RESOURCES
+    coalesce(array::join(pageBuilder[].selectedResources[]->title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].selectedResources[]->excerpt, " "), "") + " " +
+
+    // PEOPLE
+    coalesce(array::join(pageBuilder[].people[]->name, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].people[]->title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].people[]->bio, " "), "") + " " +
+
+    // BLOCK CONTENT
+    coalesce(array::join(pageBuilder[].content[_type == "block"].children[].text, " "), "") + " " +
+
+    // NESTED SECTIONS
+    coalesce(array::join(pageBuilder[].sections[].heading, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sections[].subheading, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sections[].eyebrow, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sections[].sectionHeading.heading, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sections[].sectionHeading.subheading, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sections[].sectionHeading.eyebrow, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sections[].features[].title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sections[].features[].description, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sections[].features[].eyebrow, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sections[].cards[].title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sections[].cards[].description, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sections[].description[_type == "block"].children[].text, " "), "") + " " +
+
+    // COMPARISON TABLE
+    coalesce(array::join(pageBuilder[].columns, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].rows[].label, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].rows[].column1, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].rows[].column2, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].rows[].column3, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].rows[].column4, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].rows[].column5, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].rows[].column6, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].rows[].values[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].footnote[_type == "block"].children[].text, " "), "") + " " +
+
+    // GRAPHIC SECTION
+    coalesce(array::join(pageBuilder[].hotspots[].title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].hotspots[].description, " "), "") + " " +
+
+    // SECTION HEADING
+    coalesce(array::join(pageBuilder[].subheading, " "), "") + " " +
+
+    // FORM
+    coalesce(array::join(pageBuilder[].formReference->title, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].formReference->description, " "), "") + " " +
+
+    // CONTACT INFO
+    coalesce(array::join(pageBuilder[].address.street, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].address.suite, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].address.city, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].address.state, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].address.zipCode, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].email, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].phone, " "), "") + " " +
+
+    // LOGOS
+    coalesce(array::join(pageBuilder[].logos[].name, " "), "") + " " +
+
+    // GLOSSARY
+    coalesce(array::join(pageBuilder[].aTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].aTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].bTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].bTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].cTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].cTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].dTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].dTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].eTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].eTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].fTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].fTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].gTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].gTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].hTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].hTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].iTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].iTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].jTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].jTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].kTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].kTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].lTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].lTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].mTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].mTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].nTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].nTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].oTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].oTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].pTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].pTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].qTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].qTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].rTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].rTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].sTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].tTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].tTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].uTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].uTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].vTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].vTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].wTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].wTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].xTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].xTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].yTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].yTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].zTerm[].term, " "), "") + " " +
+    coalesce(array::join(pageBuilder[].zTerm[].definition[_type == "block"].children[].text, " "), "") + " " +
+
+    // SOLUTION CATEGORY SPECIFIC
+    coalesce(array::join(solutionCategoryPageComponents[].component[].heading, " "), "") + " " +
+    coalesce(array::join(solutionCategoryPageComponents[].component[].subheading, " "), "") + " " +
+    coalesce(array::join(solutionCategoryPageComponents[].component[].integrations[].title, " "), "") + " " +
+    coalesce(array::join(solutionCategoryPageComponents[].component[].integrations[].description, " "), "") + " " +
+    coalesce(array::join(solutionCategoryPageComponents[].component[].solutions[].title, " "), "") + " " +
+    coalesce(array::join(solutionCategoryPageComponents[].component[].solutions[].description, " "), ""),
+
+  // VALIDATION
+  "validation": {
+    "hasContent": defined(
+      coalesce(title, name, "") + " " +
+      coalesce(array::join(pageBuilder[].integrations[].title, " "), "")
+    ),
+    "contentLength": length(
+      coalesce(title, name, "") + " " +
+      coalesce(array::join(pageBuilder[].integrations[].title, " "), "") + " " +
+      coalesce(array::join(pageBuilder[].integrations[].description, " "), "")
+    ),
+    "containsDatabricks": "Databricks" in pageBuilder[].integrations[].title
+  }
+}

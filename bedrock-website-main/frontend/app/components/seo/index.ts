@@ -1,0 +1,1 @@
+export { StructuredData, OrganizationStructuredData } from './structured-data';

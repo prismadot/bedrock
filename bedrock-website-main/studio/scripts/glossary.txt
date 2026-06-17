@@ -1,0 +1,1513 @@
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/access-control"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">access control<!-- --> →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">An
+                    intelligent system that grants and denies permissions to access data, and continuously reviews
+                    whether existing permissions are appropriate.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/active-data-collection"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">active data collection<!-- --> →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Collecting
+                    data about a person or organization with their knowledge, such as making them fill out a form
+                    emblazoned with your logo.<br><br>Compare with passive data collection, which happens without the
+                    entity’s knowledge.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/adequate-level-of-protection"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">adequate level of protection<!-- --> →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">An
+                    organization’s overall security posture, including its choices of security solutions, that
+                    demonstrate whether its commitment to security is commensurate with the risk and magnitude of harm
+                    resulting from loss, unauthorized access, or mutation of the data. Falling below an adequate level
+                    of protection might give grounds to a lawsuit alleging negligence.</p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity:0;transform:translateY(20px)">
+                </p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">The GDPR
+                    narrowly defines “adequate level of protection” as a European Commission decision that a non-EU
+                    country offers a similar level of protection for personal data as the EU for the purposes of
+                    cross-border data transfers.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/anomaly"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">anomaly<!-- --> →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A mismatch
+                    between routine and expected behavior of a user or organization, and the observed actual behavior.
+                    An anomaly could be a signature of an attack.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/anonymization"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">anonymization<!-- --> →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">The
+                    process of removing personally identifiable information (PII) from data so that the data can no
+                    longer identify its source.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/anonymous-data"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">anonymous data<!-- --> →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Data that
+                    does not contain any personally identifiable information (PII).</p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">The GDPR
+                    does not apply to anonymous data.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/appropriate-safeguards"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">appropriate safeguards<!-- --> →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">The
+                    collection of security products, people, and techniques that reduce a system’s vulnerability to
+                    threats, which is commensurate with the risk and magnitude of harm resulting from loss, unauthorized
+                    access, or mutation of the data.</p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">The GDPR
+                    narrowly defines “appropriate safeguards” as one of several written legal terms (such as standard
+                    contractual clauses) required to perform cross-border transfers of personal data.</p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;"><br></p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/audit-trail"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">audit trail<!-- --> →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A
+                    continuous record of events (such as API calls) that answers questions such as what data was
+                    attempted to be accessed when, and by whom.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/auditing"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">auditing<!-- --> →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A manual
+                    or automated examination of records for a specific purpose.<br><br>Examples of audits include access
+                    audits, which determine whether users and third parties have appropriate permissions, and
+                    certification audits, which determine whether an organization’s employees follow its written
+                    procedures.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/authentication"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">authentication<!-- --> →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">The
+                    process of verifying the user is who they purport to be.</p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Compare
+                    with authorization, which is the process of verifying what data the user may access.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/automated-processing"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">automated processing<!-- --> →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Using
+                    computers to analyze data and make decisions.<br><br>The GDPR restricts the use of purely automated
+                    processing from making important decisions about people’s rights and freedoms.<br><br>A common
+                    paradigm is having a “human in the loop” to review the results of automated processing.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/availability"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">availability<!-- --> →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Timely and
+                    reliable access to data by those authorized to access it.</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/brazil-general-data-protection-law"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">brazil general data protection law →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A
+                    Brazilian law similar to the GDPR that applies to data processing taking place in Brazil or
+                    targeting its people.<br><br>Organizations must report incidents within 2 working days. Fines can
+                    reach up to 2% of an organization’s revenue, with a limit of 50 million reals per
+                    violation.<br><br>Official text: <a class="text-neutral-100"
+                        href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm">LEI Nº 13.709, DE
+                        14 DE AGOSTO DE 2018</a></p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/casb"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">casb →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Software
+                    that enforces security policies across hybrid and multi-cloud environments.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/ccpa"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">ccpa →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">An acronym
+                    for the California Consumer Privacy Act, which applies to businesses operating in California that
+                    control the personal information of California consumers.<br><br>Breach fines are up to $2,500 per
+                    accidental violation per consumer, $7,5000 per intentional violation per consumer, and there is a
+                    private right for consumers to sue separately.</p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">The CCPA
+                    was amended by the California Privacy Rights Act (CRPA), which added a notification requirement.
+                    Notification of an incident must take place “without unreasonable delay.”<br><br>Official summary:
+                    <a class="text-neutral-100" href="https://oag.ca.gov/privacy/ccpa">California Office of the Attorney
+                        General</a><br>Official text: <a class="text-neutral-100"
+                        href="https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?division=3.&amp;part=4.&amp;lawCode=CIV&amp;title=1.81.5">California
+                        Civil Code Title 1.81.5.1798.100</a></p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/cdo"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">cdo →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">An acronym
+                    for the Chief Data Officer, the senior executive responsible for their organization’s data
+                    strategy.<br><br>A data strategy might include its policies on data sources, quality, business
+                    value, and lifecycle.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/certification"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">certification →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A
+                    declaration by an independent, third-party auditor that it has reviewed the organization’s records
+                    and determined that the organization meets certification standards such as SOC 2 or ISO 27001.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/ciso"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">ciso →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">An acronym
+                    for the Chief Information Security Officer, the senior executive responsible for their
+                    organization’s information security strategy.<br><br>An information security strategy might include
+                    identifying all the data and assets of the organization, creating and practicing strategies to
+                    protect it, detecting vulnerabilities and potentially malicious activity, and responding to threats.
+                </p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/cloud-native-database"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">cloud native database →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A database managed by a cloud service
+                    provider.<br><br>Examples offered by AWS include Amazon Aurora, Amazon Relational Database Service,
+                    Amazon Neptune, and Amazon Timestream.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/confidentiality"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">confidentiality →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Preserving and enforcing restrictions on data
+                    access and disclosure.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/consent"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">consent →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Consent is one of six legal bases for an
+                    organization to process someone’s personal data under the GDPR.<br><br>However, under the GDPR,
+                    consent may be revoked at any time.<br><br>Therefore, organizations that prefer consistent access to
+                    personal data should rely on the other legal bases.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/cpo"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">cpo →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An acronym for the Chief Privacy Officer, the
+                    senior executive responsible for their organization’s compliance with privacy laws and programs.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/cross-border-data-transfer"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">cross border data transfer →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">The transfer of data across national
+                    borders.<br><br>Cross-border data transfers might be governed by data localization and data
+                    protection and privacy laws, depending on the origin, destination, and type of data being
+                    transferred.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/csp"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">csp →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An acronym for cloud service provider, the largest
+                    of which are AWS, Microsoft Azure, and Google Cloud Platform.<br><br>More than 90% of enterprise
+                    organizations store data in one or more clouds. For those organizations, a frictionless
+                    cybersecurity strategy requires real-time, multi-cloud visibility and response.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/cybersecurity"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">cybersecurity →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Prevention of damage to IT systems and data stored
+                    on those systems, to ensure the data’s availability, integrity, and confidentiality.</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-bill-of-materials-dbom"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">data bill of materials (DBOM) →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A DBOM
+                    provides a clear and concise record of all the data that has been used in the creation and operation
+                    of your Generative AI models.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-breach"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">data breach →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">The
+                    unauthorized disclosure, theft, loss, mutilation, or destruction of data.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-breach-notification"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">data breach notification →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A legal requirement that organizations notify
+                    government authorities and affected persons of a data breach, often within a limited period of time
+                    that begins when the breach or cybersecurity incident was discovered.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-broker"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data broker →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An organization that engages in the collection of
+                    other people’s data for resale and profit.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-catalog"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data catalog →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A universal, deduplicated list of every data class
+                    an organization intends to store (such as employee names and employee addresses), and where the
+                    organization intends to store it.<br><br>A frictionless data security solution quickly builds and
+                    updates data inventories, which are lists of what data the organization actually has. Data
+                    inventories verify the accuracy of and compliance with the overall data catalog</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-categorization"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data categorization →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Identification of data based on its attributes and
+                    properties.<br><br>For example, assuming there are no dashes, the data categorization of a 9-digit
+                    number could be either a US Social Security number, a US mailing Zip+4 code, or none of the above,
+                    depending on its context. If the context of the data is a list of addresses, the data is likely to
+                    be Zip+4. However, if the context of data is non-US addresses, then the data classification is some
+                    other data class.</p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Legacy data discovery and classification solutions
+                    rely on regular expressions that categorize 9-digit numbers as Social Security numbers. Therefore,
+                    they are unable to perform data categorization with accuracy, leading to many false positives, which
+                    makes them difficult and time-consuming to use.</p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A frictionless data discovery and classification
+                    solution uses automated reasoning to perform data categorization efficiently and accurately.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-class"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data class →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A description of a type of data.<br><br>Examples of
+                    data classes might include “employee Zip codes” and “employee mailing addresses.”</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-classification"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data classification →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Identification of how sensitive the data
+                    is.<br><br>Data classification informs a data security team of how to prioritize their data security
+                    efforts across their organization. Examples of how sensitive data is can include severity ratings
+                    such as low, medium, and high.<br><br>Data classification is nuanced. For example, a number that
+                    resembles a US Social Security number might not be sensitive if it is test data, because it is of no
+                    value, and needs minimal security. However, intellectual property might be critically sensitive,
+                    even if it is unique to a single organization, and requires the greatest attention from the security
+                    team.<br><br>Legacy data discovery and classification tools rely on predefined regular expressions
+                    that are unable to understand the nuances above. Therefore, they often arrive at incorrect
+                    sensitivity ratings. A fictionless data discovery and classification solution uses automated
+                    reasoning to categorize data accurately, using its business context.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-controller"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data controller →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A GDPR term that refers to a person or organization
+                    that determines the purposes and means of processing (from collecting to storing) personal data.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-flow"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data flow →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">The movement of data throughout its lifecycle, from
+                    collection to use to archival storage and, in some cases, deletion.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-flow-diagram"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data flow diagram →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A visual representation of data flow through one or
+                    more IT systems throughout the data’s lifecycle.<br><br>There are two types of diagrams. The first
+                    is how the data should flow, which is used to define a data lifecycle policy. The second is how the
+                    data actually flows, which is used for detecting potential vulnerabilities such as inappropriate
+                    permissions and attacks such as data exfiltration.<br><br>Frictionless data security solutions
+                    provide real-time data flow diagrams, which help security teams quickly understand potentially
+                    problematic data flows.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-inventory"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data inventory →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">One of potentially many lists of data within a
+                    boundary (such as an Amazon S3 bucket, an IT environment, or a cloud region).<br><br>A frictionless
+                    data security solution builds and updates data inventories in real time, and enriches them with
+                    details such as the data’s overall sensitivity, importance of the organization’s business
+                    importance, regulations that might apply to the data, and other details.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-localization"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data localization →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A legal requirement that organizations must locate
+                    certain data in a specific geopolitical location (often called “data sovereignty”) and, if
+                    transferred or copied outside of that location, the organization must adhere to certain
+                    rules.<br><br>75% of all countries have some data localization laws.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-loss"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data loss →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">The exposure of data, whether sensitive or not,
+                    through either data theft or other means.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-minimization"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data minimization →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A principle from GDPR Article 5.<br><br>Data
+                    minimization means that processing of personal data shall be adequate, relevant, and limited to what
+                    is necessary in relation to the purpose of the processing.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-processing"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data processing →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Under the GDPR, data processing is any operation
+                    performed on personal data, including collection, storage, use, or disclosure.<br><br>A data
+                    controller (for example, an organization) determines the purposes and means of processing personal
+                    data.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-processor"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data processor →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Under the GDPR, an organization may hire a third
+                    party to help it process data. The organization that possesses the data is called the data
+                    controller. The third party hired is called the data processor.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-protection"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data protection →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">In North America, data protection ordinarily refers
+                    to data security: protecting the confidentiality, integrity, and availability of data.<br><br>In the
+                    EU, data protection ordinarily refers to what North Americans call data privacy: the rights of
+                    people whose data is processed by organizations.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-protection-impact-assessment"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data protection impact assessment →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A DPIA is a written document that describes how
+                    data will be processed, for what reasons, the risks to the rights and freedoms of people whose data
+                    is processed, and the security measures to mitigate those risks.<br><br>DPIAs might be required
+                    under the GDPR, CPRA, or other applicable data protection laws.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-protection-principles"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data protection principles →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A set of principles that govern the use of personal
+                    data set forth in GDPR Article 5.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-residency"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data residency →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">The physical and geopolitical location where data
+                    is stored, which might be a strategic decision.<br><br>For example, data residency in some countries
+                    might benefit from their financial secrecy laws, whereas data residency in other countries might
+                    give that country’s government access to the data.<br><br>Data residency can be informed by data
+                    localization laws.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-security-posture-management-dspm"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data security posture management (dspm) →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Software that shows where sensitive data is, who
+                    has access to it, how it is being used, and how sensitive it is.<br><br>Due to data sprawl in
+                    multi-cloud environments, not all DSPM software can keep pace with data sprawl and constant changes
+                    to access management, leading to blind spots. Frictionless DSPM software can analyze changes to data
+                    in real time.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-sprawl"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data sprawl →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An exponential and often uncontrolled increase in
+                    the amount of data that organizations create and store.<br><br>For example, 90% of all data was
+                    generated in the last two years.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-store"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data store →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Any data repository, whether object, block, or file
+                    storage, or a database, data warehouse, or data lake, that allows for the retention of and access to
+                    data.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-subject"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data subject →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A natural person who is identified or is
+                    identifiable, directly or indirectly, by reference to some data.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/data-theft"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">data theft →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Data loss that occurs due to a malicious actor, as
+                    opposed to data loss that occurs due to a non-malicious misconfiguration or mistake.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/ddr"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">ddr →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Any acronym for data detection and
+                    response.<br><br>DDR continuously analyzes data activities within an organization’s multi-cloud
+                    environment to detect anomalies, unauthorized access, and potential vulnerabilities in real
+                    time.<br><br>DDR is the evolution of antivirus software (which only scans for virus signatures) and
+                    DLP software (which only enforces data limited policies in certain environments).</p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">DDR functionality is an essential component of a
+                    DSPM solution.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/dlp"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">dlp →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An acronym for data loss prevention.<br><br>DLP
+                    solutions have been superseded by DSPM solutions.<br><br>An example of a DLP rule provided by a
+                    solution is: “If a Microsoft Excel spreadsheet contains US Social Security numbers, users will not
+                    be able to attach that spreadsheet file to a Microsoft Outlook email.”<br><br>DLP is limited by the
+                    number of environments supported, the up-front labor required to identify and tag sensitive data,
+                    and the types of actions it can prevent.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/dpa"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">dpa →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An acronym for data processing agreement.<br><br>A
+                    DPA is a written contract between a data controller and a data processor that it hires to process
+                    data it controls.<br><br>If data is protected by the GDPR, then a DPA is required to hire the data
+                    processor.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/dpo"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">dpo →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An acronym for Data Protection Officer, a role that
+                    is required by the GDPR for organizations that process data of people in the EU on a large scale.
+                </p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/drm"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">drm →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An acronym for digital rights
+                    management.<br><br>DRM is the management of access to mass-distributed digital content, such as
+                    software, using encryption.</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/encrypted-data"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">encrypted data →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">
+                    Cryptographic transformation of data in plaintext into ciphertext to prevent the data from being
+                    read by anyone but intended recipients. Those possessing the encryption can decrypt and read the
+                    data.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/eu-us-data-privacy-framework"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">eu us data privacy framework →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A data
+                    transfer framework that replaces the EU-US Privacy Shield.<br><br>The European Commission declared
+                    that the EU-US Data Privacy Framework provided adequate protection for cross-border transfers in
+                    2023.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/european-data-protection-board"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">european data protection board →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A board composed of the heads of Europe’s national
+                    data protection bodies, it enforces data protection law at the national and cross-border levels.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/european-data-protection-supervisor"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">european data protection supervisor →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An authority that monitors EU institutions’
+                    compliance with the GDPR.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/exact-matching"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">exact matching →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A 100% similarity between the data class being
+                    sought and the data scanned.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/exfiltration"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">exfiltration →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">The unauthorized transfer of data from an IT
+                    system.</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/false-positive"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">false positive →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">An
+                    erroneous result. For example, a discovery and classification tool using regular expressions might
+                    mark every 9-digit sequence as a US Social Security number. However, US mailing ZIP+4 codes are also
+                    represented as 9-digit numbers. The solution might erroneously classify all ZIP+4 codes as Social
+                    Security numbers. All those classifications are false positives.<br><br>The opposite of a false
+                    positive is a false negative. An example of a false negative is a US Social Security number that was
+                    not detected by the solution, even though it was a 9-digit sequence.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/finra"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">finra →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">An acronym
+                    for the US Financial Industry Regulatory Authority, which regulates brokers.</p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">FINRA has
+                    breach notification rules and enforcement powers related to cybersecurity incidents.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/fuzzy-matching"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">fuzzy matching →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A less-than-100% similarity between a data class
+                    sought and the data scanned.</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/gdpr"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">gdpr →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">An
+                    abbreviation for the EU’s General Data Protection Regulation, which was the first law to enumerate
+                    the rights of “data subjects” – natural persons in the EU whose data was collected and processed by
+                    organizations.<br><br>The GDPR also imposes rules on “data controllers and processors” – the
+                    organizations with other people’s personal data.<br><br>The GDPR requires organizations to notify
+                    their national data protection authority within 72 hours of a breach.<br><br>Each violation can be
+                    punishable by fines of up to 10 million Euros or 2% of an organization’s entire annual global
+                    turnover (revenue), whichever is higher.</p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Full text:
+                    <a class="text-neutral-100" href="https://gdpr.eu/tag/gdpr/">General Data Protection Regulation
+                        (GDPR)</a></p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/ghost-data"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">ghost data →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Secondary copies (such as backups or snapshots) of
+                    primary resources that no longer exist. The organization’s IT team might have forgotten that the
+                    secondary copies still exist. Those secondary copies might no longer be monitored by the IT team,
+                    creating unnecessary storage costs and potential vulnerabilities for exploitation.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/glba"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">glba →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An abbreviation for the US Gramm-Leach-Bliley Act,
+                    which protects the nonpublic information on consumers obtained by financial services providers and
+                    is enforced by the Federal Trade Commission.<br><br>The Gramm-Leach-Bliley Act applies not only to
+                    traditional lenders such as banks, it also applies to retailers, universities, auto dealerships and
+                    carmakers, and any other business that lends money to consumers.<br><br>Each violation can be
+                    punishable by fines up to $100,000 per violation. Individuals in charge might be fined up to $10,000
+                    per violation and subject to criminal prosecution and up to 5 years in prison.<br></p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Federal Register: <a class="text-neutral-100"
+                        href="https://www.federalregister.gov/documents/2021/12/09/2021-25735/privacy-of-consumer-financial-information-rule-under-the-gramm-leach-bliley-act">Privacy
+                        of Consumer Financial Information Rule Under the Gramm-Leach-Bliley Act (2021)</a></p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/health-breach-notification-rule"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">health breach notification rule →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A rule in
+                    HIPAA, introduced by HITECH, that defines a reportable breach, and when to notify affected
+                    individuals, the media, and Health and Human Services.<br><br>Breaches are subsequently investigated
+                    by the Health and Human Services Office of Civil Rights.<br><br>Summary: <a class="text-neutral-100"
+                        href="https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html">Health and
+                        Human Services Breach Notification Rule</a><br>List of: <a class="text-neutral-100"
+                        href="https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf">Breaches under investigation</a>
+                </p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/hipaa"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">hipaa →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">An acronym
+                    for the US Health Insurance Portability and Accountability Act, which introduced a Security Rule and
+                    a Privacy Rule for health care providers, insurers, and companies doing business with them that
+                    access their patient data.<br><br>HIPAA protects patient health information, abbreviated PHI.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/hitech"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">hitech →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An acronym for the US Health Information Technology
+                    for Economic and Clinical Health Act, which amended HIPAA by adding the health breach notification
+                    rule.<br><br>HITECH also added a tiered list of fines and prison sentences for violations of the
+                    HIPAA privacy rule. They include up to 10 years of imprisonment for a HIPAA violation with the
+                    intent to sell, transfer, or use identifiable health information for commercial advantage, personal
+                    gain or malicious harm.</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/information-security-policy"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">information security policy →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A required
+                    policy document for multiple compliance certifications (such as SOC 2 and ISO 27001) that defines,
+                    at a high level, the who, what, where, why, and how an organization approaches its information
+                    security. Other policies are required to document specifics.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/insider-threat"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">insider threat →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A
+                    cybersecurity risk that has authorized access to data within an organization’s security
+                    perimeter.<br><br>Examples include an employee, contractor, vendor, or connected third party
+                    application.<br><br>A frictionless data security solution detects overprovisioned and improperly
+                    provisioned access to data, and well as unapproved data movement, in real time.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/integrity"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">integrity →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Ensuring that the data is authentic, and preventing
+                    the unauthorized mutilation or destruction of data.<br><br>Integrity can be verified through
+                    techniques such as tracing the lineage of the data and identifying whether it was changed at any
+                    time, how it changed, and who changed it.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/irm"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">irm →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An acronym for information rights management, which
+                    is a subset of DRM.<br><br>IRM solutions encrypt documents and spreadsheets so that they are
+                    generally inaccessible, even if exfiltrated by a threat actor. However, a user specifically
+                    authorized by the IRM solution can access the secured document or spreadsheet.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/iso-27001"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">iso 27001 →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An industry-agnostic security standard that is
+                    popular in Europe.<br><br>Organizations achieve certification through a third-party
+                    audit.<br><br>Standards (behind paywall): <a class="text-neutral-100"
+                        href="https://www.iso.org/standard/27001">ISO/IEC 27001:2022</a></p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/least-privilege"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">least privilege →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A security
+                    principle requiring each entity (such as a user or third party application) be granted only the
+                    minimum amount of access to data that it needs to perform its function.<br><br>Often, least
+                    privilege is enforced through quarterly audits, which might not detect a potential issue in
+                    time.<br><br>A frictionless data security solution can detect a history of unused permissions and
+                    propose remediation.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/legal-basis-for-processing"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">legal basis for processing →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A
+                    reference to GDPR Article 6, which requires an organization to base its collection and use of data
+                    on 1 of 6 legal bases.<br><br>The most common legal bases are performance of a contract and
+                    legitimate interests of the organization.</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/malconfiguration"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">malconfiguration →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A
+                    deliberate misconfiguration made by a malicious actor, as opposed to an ordinary misconfiguration or
+                    mistake made by a person without malice.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/malware"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">malware →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Software
+                    inserted into an IT environment, usually without the IT team’s knowledge, with the purpose of
+                    compromising the confidentiality, integrity, or availability of an organization’s data or otherwise
+                    disrupting the organization.<br><br>Ransomware is a type of malware.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/managed-database"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">managed database →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A database service where a third party (such as a
+                    public cloud or managed services provider) is responsible for the database’s security, availability,
+                    and operation. In exchange for paying a managed service fee, the organization’s IT team frees itself
+                    from database management tasks to work on driving business outcomes.<br><br>Compare with an
+                    unmanaged data store.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/masked-data"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">masked data →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Previously sensitive data has been replaced with
+                    similar but fictitious data, for example, by using a substitution algorithm.<br><br>Masked data is
+                    used in environments where data should be realistic but not real.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/metadata"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">metadata →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A description of data, that does not include the
+                    actual contents of the data.<br><br>For example, a text file named customer_phone_numbers.txt
+                    contains fifty 10-digit phone numbers.<br><br>An example of the data is any of the phone
+                    numbers.<br><br>Examples of the metadata include: the file name, the file type, the file size in
+                    bytes, the times when the file was created and last modified, the number of rows in the file, the
+                    number of characters in each row, the type of characters in each row, and the fact that all of the
+                    rows have a similar set of characters.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/mfa"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">mfa →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An acronym for multi-factor
+                    authentication.<br><br>Multi-factor authentication verifies a user is who they say they are by
+                    requiring them to provide two or more independent credentials, such as: something they know (such as
+                    a password), something they have (such as a security token or authenticator app), and something they
+                    are (such as a fingerprint).</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/misconfiguration"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">misconfiguration →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">The most common cause of cybersecurity incidents.
+                    Misconfiguration involves an IT team or user accidentally selecting a configuration that creates a
+                    vulnerability. A common example is an IT team configuring their Amazon S3 bucket to accept public
+                    traffic, when it contains sensitive information.</p>
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);"><br></p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/misplaced-data"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">misplaced data →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Data that is stored in an unapproved
+                    location.<br><br>Common examples include: sensitive data stored in publicly accessible locations,
+                    sensitive data exfiltrated outside of the company’s data perimeter, and data about residents of one
+                    country located in another continent in violation of data localization rules.<br><br>A frictionless
+                    data security solution can establish and enforce trust boundaries. It not only discovers previously
+                    misplaced data, but also detects activity that could potentially create misplaced data in real time.
+                </p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/negligence"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">negligence →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Grounds
+                    for a fine or lawsuit.<br><br>A complaint of negligence alleges that an organization had a duty to
+                    secure its data or follow relevant laws or industry standards, but failed to do so, and the failure
+                    caused harm to a stakeholder (such as customers or citizens whose sensitive data was disclosed, or
+                    shareholders who suffered a loss in corporate value).</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/nist"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">nist →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">An
+                    abbreviation for the US National Institute of Standards and Technology.<br><br>NIST is a government
+                    agency that promotes national innovation by advancing technology.<br><br>For example, NIST publishes
+                    frameworks to help organizations understand and improve their management of cybersecurity risk.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/notice-at-collection"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">notice at collection →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A CCPA requirement to give notice to consumers
+                    that: an organization is collecting information about them, the purposes of that collection, and the
+                    retention period.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/npi"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">npi →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An abbreviation for nonpublic personal information
+                    as defined by the GBLA.<br><br>NPI is any personally identifiable financial information that a
+                    financial institution collects about an individual in connection with providing a financial product
+                    or service, unless that information is otherwise publicly available.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/nydfs-cybersecurity-regulation"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">nydfs cybersecurity regulation →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">The New York State Department of Financial Services
+                    (NYDFS) Cybersecurity Regulation covers any organization regulated by that department. It requires
+                    organizations to follow a regular schedule of reporting and conducting risk assessments, among other
+                    requirements.<br><br>NYDFS requires notification within 72 hours after an incident. Past settlements
+                    for cybersecurity-related violations include fines in the millions of dollars.<br><br>Summary: <a
+                        class="text-neutral-100" href="https://www.dfs.ny.gov/industry_guidance/cybersecurity">NYDFS
+                        Cybersecurity Resource Center</a></p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/obfuscated-data"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">obfuscated data →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Previously
+                    sensitive data that has been “de-identified” through techniques such as masking, encryption, and/or
+                    tokenization to remove the PII.<br><br>Obfuscated data exfiltrated as part of a security incident
+                    has no value to a threat actor.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/opt-in"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">opt in →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A
+                    demonstration of a user’s affirmative consent, normally through an active choice (such as clicking a
+                    button labeled Accept).</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/opt-out"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">opt out →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A demonstration of a user’s revocation of their
+                    consent, normally through an active choice (such as clicking a button labeled Unsubscribe).</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/passive-data-collection"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">passive data collection →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Collecting
+                    data about a person or organization without their knowledge, such as crawling their public filings
+                    and social media accounts, and purchasing information about them from data brokers.<br><br>Compare
+                    with activity data collection, which happens with the entity’s knowledge.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/pci-dss"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">pci dss →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">An acronym
+                    for Payment Card Industry Data Security Standard.<br><br>PCI DSS is a set of security standards for
+                    organizations handling credit card data. Compliance is required by major credit card brands such as
+                    Visa and Mastercard.<br><br>Organizations demonstrate compliance by completing third-party
+                    audits.<br><br>Standards: <a class="text-neutral-100"
+                        href="https://www.pcisecuritystandards.org/document_library/">PCI DSS</a></p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/phi"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">phi →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An acronym for protected health information, which
+                    is protected by HIPAA.<br><br>PHI is any information that can identify an individual and was
+                    created, used, or disclosed in the course of providing a health care service.<br><br>Not all medical
+                    data is PHI. For example, an employee file that contains medical data would ordinarily not be PHI,
+                    because most employers do not provide healthcare to employees.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/pii"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">pii →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An acronym for personally identifiable information,
+                    originating from NIST.<br><br>PII is any information that can be used to identify a person.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/purpose-limitation"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">purpose limitation →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A CCPA requirement that organizations limit their
+                    usage of consumer data to the purposes disclosed to the consumer at time of collection (unless the
+                    organization provides a subsequent notice to the consumer).</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/ransomware"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">ransomware →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A type of
+                    malicious attack where threat actors gain access to an organization’s data and exert control over
+                    its data in some way (whether via encryption or threatened public release) unless the organization
+                    pays a ransom.<br><br>Less than 50% of organizations that pay ransoms actually receive their data
+                    back. Therefore, organizations must invest in identification, protection, detection, and response
+                    solutions to protect their data.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/retention"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">retention →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">The length
+                    of time an organization retains different categories of data, which is often set by a data retention
+                    policy.<br><br>Some regulations require indefinite retention of certain data (such as SEC Rule
+                    17a-4’s requirement to preserve electronic records in a “non-erasable format”).<br><br>Other
+                    regulations require the deletion of certain data (such as the GDPR’s “right to be forgotten”).</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/right-of-access"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">right of access →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A right established by GDPR Article 15 for a person
+                    in the EU to ask an organization to provide the data they have about them.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/right-to-be-forgotten"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">right to be forgotten →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A reference to the “right to erasure” established
+                    by GDPR Article 17 for a person to erase data about them in certain limited conditions.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/right-to-be-informed"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">right to be informed →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A legal duty arising from the GDPR, CCPA, and
+                    similar laws to inform people approached for data collection with basic information including who is
+                    collecting the information and for what purpose.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/right-to-correct"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">right to correct →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A reference to the “right to rectification”
+                    established by GDPR Article 16 for a person to request an organization to provide a rectification of
+                    inaccurate data about them.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/right-to-deletion"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">right to deletion →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A reference to the “right to erasure” established
+                    by GDPR Article 17 for a person to erase data about them in certain limited conditions.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/risk-assessment"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">risk assessment →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A cybersecurity risk assessment identifies,
+                    estimates, and prioritizes risks to an organization’s IT systems.<br><br>Regular risk assessments
+                    are required by certain laws and certifications.</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/sarbanes-oxley-act"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">sarbanes oxley act →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A US law
+                    that requires publicly-traded companies to report on material risks enforced by the Securities and
+                    Exchange Commission (SEC).<br><br>The SEC has increased its attention toward cybersecurity risks,
+                    including issuing a rule that material incidents must be disclosed within 4 business days.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/sensitive-data"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">sensitive data →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">See
+                    sensitive information.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/sensitive-data-discovery-and-classification"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">sensitive data discovery and classification →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">The automated or manual capability to scan a large
+                    volume of data to pinpoint exactly what data is sensitive, and why it is sensitive (e.g., what is
+                    its categorization, what is its classification, and which law protects it).<br><br>Legacy discovery
+                    and classification tools use predefined regular expressions in the form of “nine digits equals a US
+                    Social Security number.” These regular expressions create many false positives (for example, many
+                    other types of data can be nine digits, including synthetic and test data). The volume of false
+                    positives causes many organizations to constantly re-tune their regular expressions before
+                    abandoning their discovery and classification efforts.<br><br>Frictionless data discovery and
+                    classification solutions apply automated reasoning to learn the sensitivity of data as they scan.
+                    This means fewer false positives, along with insights that include intellectual property and trade
+                    secrets unique to the organization.<br><br>Frictionless data discovery and classification is an
+                    essential component of a DSPM solution.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/sensitive-information"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">sensitive information →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Data that, if lost, misused, accessed without
+                    proper authorization, or mutilated, could adversely affect an organization’s interests, the conduct
+                    of its programs, or the privacy of its stakeholders.<br><br>NIST originally defined “sensitive
+                    information” to refer to information that, if involved in an incident, could adversely affect the
+                    interest of the US or the conduct of its federal programs, or the privacy of federal employees.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/sensitive-personal-information-data"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">sensitive personal information/data →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Lists of specific types of personally identifiable
+                    information that governments consider more sensitive than normal, and are subject to more
+                    restrictions.<br><br>Examples of sensitive personal data (SPD) defined by the GDPR include political
+                    opinions and trade union membership.<br><br>Examples of sensitive personal information (SPI) defined
+                    by the CCPA include financial account information and precise geolocation data.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/shadow-it"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">shadow it →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Any IT resource not approved by an organization’s
+                    IT team that members of the organization use to store or access the organization’s data.<br><br>An
+                    example is an employee uploading the organization’s data to ChatGPT for help preparing a report
+                    (when the organization has not approved the use of ChatGPT).</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/shadow-saas"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">shadow saas →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Any software as a service that is not approved by
+                    an organization’s IT systems, but is connected to the organization’s data.<br><br>An example is an
+                    employee logging onto their personal Microsoft OneDrive from their work laptop, which then
+                    automatically backs up data from their work laptop to OneDrive.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/soc-2-service-organization-control-type-2"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">soc 2 (service organization control type 2) →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">A cybersecurity framework developed by the American
+                    Institute of Certified Public Accountants (AICPA) to help organizations protect customer data from
+                    unauthorized access and other threats. SOC 2 audits are voluntary and assess an organization’s
+                    controls around the Trust Services Criteria: Security, Availability, Processing Integrity,
+                    Confidentiality, and Privacy. Achieving SOC 2 compliance demonstrates a company’s commitment to data
+                    security and builds trust with customers.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/sox"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">sox →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">An abbreviation for the Sarbanes-Oxley Act.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/stale-data"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">stale data →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Data that is outdated or otherwise no longer needed
+                    by an organization but that continues to reside in storage.<br><br>More than 50% of an
+                    organization’s data could be stale due to data sprawl. Stale data is expensive to store, and might
+                    be less frequently monitored, making it potentially vulnerable. Decisions accidentally based on
+                    stale data, particularly security-related data, could introduce additional risks.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/structured-data"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 0; transform: translateY(30px);">structured data →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100"
+                    style="opacity: 0; transform: translateY(20px);">Data in a standardized format.<br><br>Each data
+                    element has the same or similar characteristics, such as rows in a SQL table.</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/tokenized-data"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">tokenized data →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Previously
+                    sensitive data that has been replaced with a unique token value.<br><br>The token can be used to
+                    securely look up the original, sensitive data at any later time.<br><br>Tokenization is a common
+                    practice in financial services and health care.</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/unmanaged-data-stores"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">unmanaged data stores →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A data
+                    store that an organization’s IT team manages itself, and takes on the responsibility for
+                    foundational management tasks, including purchasing their own licenses, tuning performance,
+                    installing patches, and configuring and testing backups.<br><br>An example on AWS would be an
+                    organization running their own database on the compute provided by Amazon EC2 and storage provided
+                    by Amazon EBS.</p>
+            </div>
+        </a></div>
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/unstructured-data"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">unstructured data →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">Data in an
+                    unstructured format, where each data element can have different characteristics the the previous
+                    data element.<br><br>An example is the contents of an Amazon S3 bucket, where documents, slides,
+                    images, and video are stored together.</p>
+            </div>
+        </a></div>
+</div>
+
+<div class="space-y-8">
+    <div class="border-b pb-6 last:border-b-0"><a href="/data-security-101/vulnerability"
+            class="group block hover:bg-gray-50 -mx-4 px-4 py-2 rounded-lg transition-colors duration-200">
+            <h3 class="text-2xl md:text-6xl font-regular leading-[110%] font-sans  mb-3 group-hover:text-semantic-error transition-colors duration-200"
+                style="opacity: 1; transform: none;">vulnerability →</h3>
+            <div class="prose prose-a:text-brand">
+                <p class="text-xs leading-[110%]  mb-4 text-neutral-100" style="opacity: 1; transform: none;">A weakness
+                    in an information system that could be exploited by a malicious actor.<br><br>Common vulnerabilities
+                    include insecure configuration of cloud resources, over-permissive access granted to users and third
+                    party applications, and insecure secrets storage.<br><br>A frictionless data security solution can
+                    detect and remediate common vulnerabilities including the ones mentioned.</p>
+            </div>
+        </a></div>
+</div>

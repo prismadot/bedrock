@@ -1,0 +1,4060 @@
+[
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-access-control",
+    "term": "access control",
+    "slug": {
+      "current": "access-control",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anintelligentsystemt_nsvxwe7",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_2lijllp",
+            "text": "An intelligent system that grants and denies permissions to access data, and continuously reviews whether existing permissions are appropriate.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "access control - Data Security Glossary",
+      "description": "An intelligent system that grants and denies permissions to access data, and continuously reviews whether existing permissions are appropriate.",
+      "ogTitle": "access control - Data Security Glossary",
+      "ogDescription": "An intelligent system that grants and denies permissions to access data, and continuously reviews whether existing permissions are appropriate."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-active-data-collection",
+    "term": "active data collection",
+    "slug": {
+      "current": "active-data-collection",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "collectingdataabouta_y2ev51f",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_ow0mzwz",
+            "text": "Collecting data about a person or organization with their knowledge, such as making them fill out a form emblazoned with your logo. Compare with passive data collection, which happens without the entity’s knowledge.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "active data collection - Data Security Glossary",
+      "description": "Collecting data about a person or organization with their knowledge, such as making them fill out a form emblazoned with your logo. Compare with passive data co",
+      "ogTitle": "active data collection - Data Security Glossary",
+      "ogDescription": "Collecting data about a person or organization with their knowledge, such as making them fill out a form emblazoned with your logo. Compare with passive data co"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-adequate-level-of-protection",
+    "term": "adequate level of protection",
+    "slug": {
+      "current": "adequate-level-of-protection",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anorganizationsovera_c7im9qu",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_519zbz7",
+            "text": "An organization’s overall security posture, including its choices of security solutions, that demonstrate whether its commitment to security is commensurate with the risk and magnitude of harm resulting from loss, unauthorized access, or mutation of the data. Falling below an adequate level of protection might give grounds to a lawsuit alleging negligence.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "thegdprnarrowlydefin_6i7omln",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_v1q2deq",
+            "text": "The GDPR narrowly defines “adequate level of protection” as a European Commission decision that a non-EU country offers a similar level of protection for personal data as the EU for the purposes of cross-border data transfers.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "adequate level of protection - Data Security Glossary",
+      "description": "An organization’s overall security posture, including its choices of security solutions, that demonstrate whether its commitment to security is commensurate wit",
+      "ogTitle": "adequate level of protection - Data Security Glossary",
+      "ogDescription": "An organization’s overall security posture, including its choices of security solutions, that demonstrate whether its commitment to security is commensurate wit"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-anomaly",
+    "term": "anomaly",
+    "slug": {
+      "current": "anomaly",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "amismatchbetweenrout_nvgqz51",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_c7lnltg",
+            "text": "A mismatch between routine and expected behavior of a user or organization, and the observed actual behavior. An anomaly could be a signature of an attack.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "anomaly - Data Security Glossary",
+      "description": "A mismatch between routine and expected behavior of a user or organization, and the observed actual behavior. An anomaly could be a signature of an attack.",
+      "ogTitle": "anomaly - Data Security Glossary",
+      "ogDescription": "A mismatch between routine and expected behavior of a user or organization, and the observed actual behavior. An anomaly could be a signature of an attack."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-anonymization",
+    "term": "anonymization",
+    "slug": {
+      "current": "anonymization",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "theprocessofremoving_vjdxnh0",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_880pert",
+            "text": "The process of removing personally identifiable information (PII) from data so that the data can no longer identify its source.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "anonymization - Data Security Glossary",
+      "description": "The process of removing personally identifiable information (PII) from data so that the data can no longer identify its source.",
+      "ogTitle": "anonymization - Data Security Glossary",
+      "ogDescription": "The process of removing personally identifiable information (PII) from data so that the data can no longer identify its source."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-anonymous-data",
+    "term": "anonymous data",
+    "slug": {
+      "current": "anonymous-data",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "datathatdoesnotconta_udyfvaj",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_wx4vcow",
+            "text": "Data that does not contain any personally identifiable information (PII).",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "thegdprdoesnotapplyt_g7ntelr",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_38nv1gl",
+            "text": "The GDPR does not apply to anonymous data.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "anonymous data - Data Security Glossary",
+      "description": "Data that does not contain any personally identifiable information (PII).\n\nThe GDPR does not apply to anonymous data.",
+      "ogTitle": "anonymous data - Data Security Glossary",
+      "ogDescription": "Data that does not contain any personally identifiable information (PII).\n\nThe GDPR does not apply to anonymous data."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-appropriate-safeguards",
+    "term": "appropriate safeguards",
+    "slug": {
+      "current": "appropriate-safeguards",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "thecollectionofsecur_rdbt0ft",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_ja3rv59",
+            "text": "The collection of security products, people, and techniques that reduce a system’s vulnerability to threats, which is commensurate with the risk and magnitude of harm resulting from loss, unauthorized access, or mutation of the data.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "thegdprnarrowlydefin_k4tdu64",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_8okd4rx",
+            "text": "The GDPR narrowly defines “appropriate safeguards” as one of several written legal terms (such as standard contractual clauses) required to perform cross-border transfers of personal data.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "appropriate safeguards - Data Security Glossary",
+      "description": "The collection of security products, people, and techniques that reduce a system’s vulnerability to threats, which is commensurate with the risk and magnitude o",
+      "ogTitle": "appropriate safeguards - Data Security Glossary",
+      "ogDescription": "The collection of security products, people, and techniques that reduce a system’s vulnerability to threats, which is commensurate with the risk and magnitude o"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-audit-trail",
+    "term": "audit trail",
+    "slug": {
+      "current": "audit-trail",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "acontinuousrecordofe_iebwzhj",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_d1e1wdc",
+            "text": "A continuous record of events (such as API calls) that answers questions such as what data was attempted to be accessed when, and by whom.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "audit trail - Data Security Glossary",
+      "description": "A continuous record of events (such as API calls) that answers questions such as what data was attempted to be accessed when, and by whom.",
+      "ogTitle": "audit trail - Data Security Glossary",
+      "ogDescription": "A continuous record of events (such as API calls) that answers questions such as what data was attempted to be accessed when, and by whom."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-auditing",
+    "term": "auditing",
+    "slug": {
+      "current": "auditing",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "amanualorautomatedex_9j87tv7",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_v6iws1y",
+            "text": "A manual or automated examination of records for a specific purpose. Examples of audits include access audits, which determine whether users and third parties have appropriate permissions, and certification audits, which determine whether an organization’s employees follow its written procedures.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "auditing - Data Security Glossary",
+      "description": "A manual or automated examination of records for a specific purpose. Examples of audits include access audits, which determine whether users and third parties h",
+      "ogTitle": "auditing - Data Security Glossary",
+      "ogDescription": "A manual or automated examination of records for a specific purpose. Examples of audits include access audits, which determine whether users and third parties h"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-authentication",
+    "term": "authentication",
+    "slug": {
+      "current": "authentication",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "theprocessofverifyin_9ke7kyk",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_bmdeazf",
+            "text": "The process of verifying the user is who they purport to be.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "comparewithauthoriza_tn1ih8v",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_3lhnllr",
+            "text": "Compare with authorization, which is the process of verifying what data the user may access.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "authentication - Data Security Glossary",
+      "description": "The process of verifying the user is who they purport to be.\n\nCompare with authorization, which is the process of verifying what data the user may access.",
+      "ogTitle": "authentication - Data Security Glossary",
+      "ogDescription": "The process of verifying the user is who they purport to be.\n\nCompare with authorization, which is the process of verifying what data the user may access."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-automated-processing",
+    "term": "automated processing",
+    "slug": {
+      "current": "automated-processing",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "usingcomputerstoanal_va2zn6u",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_coug3vk",
+            "text": "Using computers to analyze data and make decisions. The GDPR restricts the use of purely automated processing from making important decisions about people’s rights and freedoms. A common paradigm is having a “human in the loop” to review the results of automated processing.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "automated processing - Data Security Glossary",
+      "description": "Using computers to analyze data and make decisions. The GDPR restricts the use of purely automated processing from making important decisions about people’s rig",
+      "ogTitle": "automated processing - Data Security Glossary",
+      "ogDescription": "Using computers to analyze data and make decisions. The GDPR restricts the use of purely automated processing from making important decisions about people’s rig"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-availability",
+    "term": "availability",
+    "slug": {
+      "current": "availability",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "timelyandreliableacc_09lgqc3",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_znqwf3y",
+            "text": "Timely and reliable access to data by those authorized to access it.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "availability - Data Security Glossary",
+      "description": "Timely and reliable access to data by those authorized to access it.",
+      "ogTitle": "availability - Data Security Glossary",
+      "ogDescription": "Timely and reliable access to data by those authorized to access it."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-brazil-general-data-protection-law",
+    "term": "brazil general data protection law",
+    "slug": {
+      "current": "brazil-general-data-protection-law",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "abrazilianlawsimilar_yksykn9",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_j7zge7b",
+            "text": "A Brazilian law similar to the GDPR that applies to data processing taking place in Brazil or targeting its people. Organizations must report incidents within 2 working days. Fines can reach up to 2% of an organization’s revenue, with a limit of 50 million reals per violation. Official text: LEI Nº 13.709, DE 14 DE AGOSTO DE 2018",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "brazil general data protection law - Data Security Glossary",
+      "description": "A Brazilian law similar to the GDPR that applies to data processing taking place in Brazil or targeting its people. Organizations must report incidents within 2",
+      "ogTitle": "brazil general data protection law - Data Security Glossary",
+      "ogDescription": "A Brazilian law similar to the GDPR that applies to data processing taking place in Brazil or targeting its people. Organizations must report incidents within 2"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-casb",
+    "term": "casb",
+    "slug": {
+      "current": "casb",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "softwarethatenforces_0yu1exz",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_i0u0126",
+            "text": "Software that enforces security policies across hybrid and multi-cloud environments.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "casb - Data Security Glossary",
+      "description": "Software that enforces security policies across hybrid and multi-cloud environments.",
+      "ogTitle": "casb - Data Security Glossary",
+      "ogDescription": "Software that enforces security policies across hybrid and multi-cloud environments."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-ccpa",
+    "term": "ccpa",
+    "slug": {
+      "current": "ccpa",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymforthecalif_1nsyxfc",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_vct82z4",
+            "text": "An acronym for the California Consumer Privacy Act, which applies to businesses operating in California that control the personal information of California consumers. Breach fines are up to $2,500 per accidental violation per consumer, $7,5000 per intentional violation per consumer, and there is a private right for consumers to sue separately.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "theccpawasamendedbyt_1mca1wf",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_sptwzzv",
+            "text": "The CCPA was amended by the California Privacy Rights Act (CRPA), which added a notification requirement. Notification of an incident must take place “without unreasonable delay.” Official summary: California Office of the Attorney General Official text: California Civil Code Title 1.81.5.1798.100",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "ccpa - Data Security Glossary",
+      "description": "An acronym for the California Consumer Privacy Act, which applies to businesses operating in California that control the personal information of California cons",
+      "ogTitle": "ccpa - Data Security Glossary",
+      "ogDescription": "An acronym for the California Consumer Privacy Act, which applies to businesses operating in California that control the personal information of California cons"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-cdo",
+    "term": "cdo",
+    "slug": {
+      "current": "cdo",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymforthechief_cws9b7w",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_q0d6jsi",
+            "text": "An acronym for the Chief Data Officer, the senior executive responsible for their organization’s data strategy. A data strategy might include its policies on data sources, quality, business value, and lifecycle.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "cdo - Data Security Glossary",
+      "description": "An acronym for the Chief Data Officer, the senior executive responsible for their organization’s data strategy. A data strategy might include its policies on da",
+      "ogTitle": "cdo - Data Security Glossary",
+      "ogDescription": "An acronym for the Chief Data Officer, the senior executive responsible for their organization’s data strategy. A data strategy might include its policies on da"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-certification",
+    "term": "certification",
+    "slug": {
+      "current": "certification",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "adeclarationbyaninde_tpmojo7",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_1jd9eqr",
+            "text": "A declaration by an independent, third-party auditor that it has reviewed the organization’s records and determined that the organization meets certification standards such as SOC 2 or ISO 27001.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "certification - Data Security Glossary",
+      "description": "A declaration by an independent, third-party auditor that it has reviewed the organization’s records and determined that the organization meets certification st",
+      "ogTitle": "certification - Data Security Glossary",
+      "ogDescription": "A declaration by an independent, third-party auditor that it has reviewed the organization’s records and determined that the organization meets certification st"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-ciso",
+    "term": "ciso",
+    "slug": {
+      "current": "ciso",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymforthechief_l81dh7t",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_r44sbao",
+            "text": "An acronym for the Chief Information Security Officer, the senior executive responsible for their organization’s information security strategy. An information security strategy might include identifying all the data and assets of the organization, creating and practicing strategies to protect it, detecting vulnerabilities and potentially malicious activity, and responding to threats.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "ciso - Data Security Glossary",
+      "description": "An acronym for the Chief Information Security Officer, the senior executive responsible for their organization’s information security strategy. An information s",
+      "ogTitle": "ciso - Data Security Glossary",
+      "ogDescription": "An acronym for the Chief Information Security Officer, the senior executive responsible for their organization’s information security strategy. An information s"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-cloud-native-database",
+    "term": "cloud native database",
+    "slug": {
+      "current": "cloud-native-database",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "adatabasemanagedbyac_hr1yyem",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_9bb94sz",
+            "text": "A database managed by a cloud service provider. Examples offered by AWS include Amazon Aurora, Amazon Relational Database Service, Amazon Neptune, and Amazon Timestream.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "cloud native database - Data Security Glossary",
+      "description": "A database managed by a cloud service provider. Examples offered by AWS include Amazon Aurora, Amazon Relational Database Service, Amazon Neptune, and Amazon Ti",
+      "ogTitle": "cloud native database - Data Security Glossary",
+      "ogDescription": "A database managed by a cloud service provider. Examples offered by AWS include Amazon Aurora, Amazon Relational Database Service, Amazon Neptune, and Amazon Ti"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-confidentiality",
+    "term": "confidentiality",
+    "slug": {
+      "current": "confidentiality",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "preservingandenforci_xwj990y",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_050r2v9",
+            "text": "Preserving and enforcing restrictions on data access and disclosure.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "confidentiality - Data Security Glossary",
+      "description": "Preserving and enforcing restrictions on data access and disclosure.",
+      "ogTitle": "confidentiality - Data Security Glossary",
+      "ogDescription": "Preserving and enforcing restrictions on data access and disclosure."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-consent",
+    "term": "consent",
+    "slug": {
+      "current": "consent",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "consentisoneofsixleg_yfwbsq8",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_tyegr8a",
+            "text": "Consent is one of six legal bases for an organization to process someone’s personal data under the GDPR. However, under the GDPR, consent may be revoked at any time. Therefore, organizations that prefer consistent access to personal data should rely on the other legal bases.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "consent - Data Security Glossary",
+      "description": "Consent is one of six legal bases for an organization to process someone’s personal data under the GDPR. However, under the GDPR, consent may be revoked at any",
+      "ogTitle": "consent - Data Security Glossary",
+      "ogDescription": "Consent is one of six legal bases for an organization to process someone’s personal data under the GDPR. However, under the GDPR, consent may be revoked at any"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-cpo",
+    "term": "cpo",
+    "slug": {
+      "current": "cpo",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymforthechief_ywkgxk6",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_udb345a",
+            "text": "An acronym for the Chief Privacy Officer, the senior executive responsible for their organization’s compliance with privacy laws and programs.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "cpo - Data Security Glossary",
+      "description": "An acronym for the Chief Privacy Officer, the senior executive responsible for their organization’s compliance with privacy laws and programs.",
+      "ogTitle": "cpo - Data Security Glossary",
+      "ogDescription": "An acronym for the Chief Privacy Officer, the senior executive responsible for their organization’s compliance with privacy laws and programs."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-cross-border-data-transfer",
+    "term": "cross border data transfer",
+    "slug": {
+      "current": "cross-border-data-transfer",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "thetransferofdataacr_sdsrz0v",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_fayn8wb",
+            "text": "The transfer of data across national borders. Cross-border data transfers might be governed by data localization and data protection and privacy laws, depending on the origin, destination, and type of data being transferred.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "cross border data transfer - Data Security Glossary",
+      "description": "The transfer of data across national borders. Cross-border data transfers might be governed by data localization and data protection and privacy laws, depending",
+      "ogTitle": "cross border data transfer - Data Security Glossary",
+      "ogDescription": "The transfer of data across national borders. Cross-border data transfers might be governed by data localization and data protection and privacy laws, depending"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-csp",
+    "term": "csp",
+    "slug": {
+      "current": "csp",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymforcloudser_wzdlaa4",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_qlrpn8u",
+            "text": "An acronym for cloud service provider, the largest of which are AWS, Microsoft Azure, and Google Cloud Platform. More than 90% of enterprise organizations store data in one or more clouds. For those organizations, a frictionless cybersecurity strategy requires real-time, multi-cloud visibility and response.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "csp - Data Security Glossary",
+      "description": "An acronym for cloud service provider, the largest of which are AWS, Microsoft Azure, and Google Cloud Platform. More than 90% of enterprise organizations store",
+      "ogTitle": "csp - Data Security Glossary",
+      "ogDescription": "An acronym for cloud service provider, the largest of which are AWS, Microsoft Azure, and Google Cloud Platform. More than 90% of enterprise organizations store"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-cybersecurity",
+    "term": "cybersecurity",
+    "slug": {
+      "current": "cybersecurity",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "preventionofdamageto_4l44g1m",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_w8s2n0h",
+            "text": "Prevention of damage to IT systems and data stored on those systems, to ensure the data’s availability, integrity, and confidentiality.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "cybersecurity - Data Security Glossary",
+      "description": "Prevention of damage to IT systems and data stored on those systems, to ensure the data’s availability, integrity, and confidentiality.",
+      "ogTitle": "cybersecurity - Data Security Glossary",
+      "ogDescription": "Prevention of damage to IT systems and data stored on those systems, to ensure the data’s availability, integrity, and confidentiality."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-bill-of-materials-dbom",
+    "term": "data bill of materials (DBOM)",
+    "slug": {
+      "current": "data-bill-of-materials-dbom",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "adbomprovidesacleara_itoe8az",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_ncuamxl",
+            "text": "A DBOM provides a clear and concise record of all the data that has been used in the creation and operation of your Generative AI models.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data bill of materials (DBOM) - Data Security Glossary",
+      "description": "A DBOM provides a clear and concise record of all the data that has been used in the creation and operation of your Generative AI models.",
+      "ogTitle": "data bill of materials (DBOM) - Data Security Glossary",
+      "ogDescription": "A DBOM provides a clear and concise record of all the data that has been used in the creation and operation of your Generative AI models."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-breach",
+    "term": "data breach",
+    "slug": {
+      "current": "data-breach",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "theunauthorizeddiscl_yv87yvi",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_6q5h24m",
+            "text": "The unauthorized disclosure, theft, loss, mutilation, or destruction of data.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data breach - Data Security Glossary",
+      "description": "The unauthorized disclosure, theft, loss, mutilation, or destruction of data.",
+      "ogTitle": "data breach - Data Security Glossary",
+      "ogDescription": "The unauthorized disclosure, theft, loss, mutilation, or destruction of data."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-breach-notification",
+    "term": "data breach notification",
+    "slug": {
+      "current": "data-breach-notification",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "alegalrequirementtha_n6d71tv",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_ukiidau",
+            "text": "A legal requirement that organizations notify government authorities and affected persons of a data breach, often within a limited period of time that begins when the breach or cybersecurity incident was discovered.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data breach notification - Data Security Glossary",
+      "description": "A legal requirement that organizations notify government authorities and affected persons of a data breach, often within a limited period of time that begins wh",
+      "ogTitle": "data breach notification - Data Security Glossary",
+      "ogDescription": "A legal requirement that organizations notify government authorities and affected persons of a data breach, often within a limited period of time that begins wh"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-broker",
+    "term": "data broker",
+    "slug": {
+      "current": "data-broker",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anorganizationthaten_ajud2jk",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_dukornr",
+            "text": "An organization that engages in the collection of other people’s data for resale and profit.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data broker - Data Security Glossary",
+      "description": "An organization that engages in the collection of other people’s data for resale and profit.",
+      "ogTitle": "data broker - Data Security Glossary",
+      "ogDescription": "An organization that engages in the collection of other people’s data for resale and profit."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-catalog",
+    "term": "data catalog",
+    "slug": {
+      "current": "data-catalog",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "auniversaldeduplicat_0mjh6mk",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_0iylsn7",
+            "text": "A universal, deduplicated list of every data class an organization intends to store (such as employee names and employee addresses), and where the organization intends to store it. A frictionless data security solution quickly builds and updates data inventories, which are lists of what data the organization actually has. Data inventories verify the accuracy of and compliance with the overall data catalog",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data catalog - Data Security Glossary",
+      "description": "A universal, deduplicated list of every data class an organization intends to store (such as employee names and employee addresses), and where the organization",
+      "ogTitle": "data catalog - Data Security Glossary",
+      "ogDescription": "A universal, deduplicated list of every data class an organization intends to store (such as employee names and employee addresses), and where the organization"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-categorization",
+    "term": "data categorization",
+    "slug": {
+      "current": "data-categorization",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "identificationofdata_kfrwmcz",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_oem75cb",
+            "text": "Identification of data based on its attributes and properties. For example, assuming there are no dashes, the data categorization of a 9-digit number could be either a US Social Security number, a US mailing Zip+4 code, or none of the above, depending on its context. If the context of the data is a list of addresses, the data is likely to be Zip+4. However, if the context of data is non-US addresses, then the data classification is some other data class.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "legacydatadiscoverya_mgki1bh",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_p40pqco",
+            "text": "Legacy data discovery and classification solutions rely on regular expressions that categorize 9-digit numbers as Social Security numbers. Therefore, they are unable to perform data categorization with accuracy, leading to many false positives, which makes them difficult and time-consuming to use.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "africtionlessdatadis_xytm08u",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_xfav1bm",
+            "text": "A frictionless data discovery and classification solution uses automated reasoning to perform data categorization efficiently and accurately.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data categorization - Data Security Glossary",
+      "description": "Identification of data based on its attributes and properties. For example, assuming there are no dashes, the data categorization of a 9-digit number could be e",
+      "ogTitle": "data categorization - Data Security Glossary",
+      "ogDescription": "Identification of data based on its attributes and properties. For example, assuming there are no dashes, the data categorization of a 9-digit number could be e"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-class",
+    "term": "data class",
+    "slug": {
+      "current": "data-class",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "adescriptionofatypeo_otyfgfe",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_9s5a5u5",
+            "text": "A description of a type of data. Examples of data classes might include “employee Zip codes” and “employee mailing addresses.”",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data class - Data Security Glossary",
+      "description": "A description of a type of data. Examples of data classes might include “employee Zip codes” and “employee mailing addresses.”",
+      "ogTitle": "data class - Data Security Glossary",
+      "ogDescription": "A description of a type of data. Examples of data classes might include “employee Zip codes” and “employee mailing addresses.”"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-classification",
+    "term": "data classification",
+    "slug": {
+      "current": "data-classification",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "identificationofhows_66scf9s",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_gus4z1s",
+            "text": "Identification of how sensitive the data is. Data classification informs a data security team of how to prioritize their data security efforts across their organization. Examples of how sensitive data is can include severity ratings such as low, medium, and high. Data classification is nuanced. For example, a number that resembles a US Social Security number might not be sensitive if it is test data, because it is of no value, and needs minimal security. However, intellectual property might be critically sensitive, even if it is unique to a single organization, and requires the greatest attention from the security team. Legacy data discovery and classification tools rely on predefined regular expressions that are unable to understand the nuances above. Therefore, they often arrive at incorrect sensitivity ratings. A fictionless data discovery and classification solution uses automated reasoning to categorize data accurately, using its business context.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data classification - Data Security Glossary",
+      "description": "Identification of how sensitive the data is. Data classification informs a data security team of how to prioritize their data security efforts across their orga",
+      "ogTitle": "data classification - Data Security Glossary",
+      "ogDescription": "Identification of how sensitive the data is. Data classification informs a data security team of how to prioritize their data security efforts across their orga"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-controller",
+    "term": "data controller",
+    "slug": {
+      "current": "data-controller",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "agdprtermthatreferst_yoiebhy",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_562fica",
+            "text": "A GDPR term that refers to a person or organization that determines the purposes and means of processing (from collecting to storing) personal data.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data controller - Data Security Glossary",
+      "description": "A GDPR term that refers to a person or organization that determines the purposes and means of processing (from collecting to storing) personal data.",
+      "ogTitle": "data controller - Data Security Glossary",
+      "ogDescription": "A GDPR term that refers to a person or organization that determines the purposes and means of processing (from collecting to storing) personal data."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-flow",
+    "term": "data flow",
+    "slug": {
+      "current": "data-flow",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "themovementofdatathr_vevf8m6",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_bipnj36",
+            "text": "The movement of data throughout its lifecycle, from collection to use to archival storage and, in some cases, deletion.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data flow - Data Security Glossary",
+      "description": "The movement of data throughout its lifecycle, from collection to use to archival storage and, in some cases, deletion.",
+      "ogTitle": "data flow - Data Security Glossary",
+      "ogDescription": "The movement of data throughout its lifecycle, from collection to use to archival storage and, in some cases, deletion."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-flow-diagram",
+    "term": "data flow diagram",
+    "slug": {
+      "current": "data-flow-diagram",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "avisualrepresentatio_ah0zgr9",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_rdear3k",
+            "text": "A visual representation of data flow through one or more IT systems throughout the data’s lifecycle. There are two types of diagrams. The first is how the data should flow, which is used to define a data lifecycle policy. The second is how the data actually flows, which is used for detecting potential vulnerabilities such as inappropriate permissions and attacks such as data exfiltration. Frictionless data security solutions provide real-time data flow diagrams, which help security teams quickly understand potentially problematic data flows.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data flow diagram - Data Security Glossary",
+      "description": "A visual representation of data flow through one or more IT systems throughout the data’s lifecycle. There are two types of diagrams. The first is how the data",
+      "ogTitle": "data flow diagram - Data Security Glossary",
+      "ogDescription": "A visual representation of data flow through one or more IT systems throughout the data’s lifecycle. There are two types of diagrams. The first is how the data"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-inventory",
+    "term": "data inventory",
+    "slug": {
+      "current": "data-inventory",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "oneofpotentiallymany_xuff3sk",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_j0p3zeg",
+            "text": "One of potentially many lists of data within a boundary (such as an Amazon S3 bucket, an IT environment, or a cloud region). A frictionless data security solution builds and updates data inventories in real time, and enriches them with details such as the data’s overall sensitivity, importance of the organization’s business importance, regulations that might apply to the data, and other details.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data inventory - Data Security Glossary",
+      "description": "One of potentially many lists of data within a boundary (such as an Amazon S3 bucket, an IT environment, or a cloud region). A frictionless data security soluti",
+      "ogTitle": "data inventory - Data Security Glossary",
+      "ogDescription": "One of potentially many lists of data within a boundary (such as an Amazon S3 bucket, an IT environment, or a cloud region). A frictionless data security soluti"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-localization",
+    "term": "data localization",
+    "slug": {
+      "current": "data-localization",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "alegalrequirementtha_qzgd5qk",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_pv9w6kt",
+            "text": "A legal requirement that organizations must locate certain data in a specific geopolitical location (often called “data sovereignty”) and, if transferred or copied outside of that location, the organization must adhere to certain rules. 75% of all countries have some data localization laws.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data localization - Data Security Glossary",
+      "description": "A legal requirement that organizations must locate certain data in a specific geopolitical location (often called “data sovereignty”) and, if transferred or cop",
+      "ogTitle": "data localization - Data Security Glossary",
+      "ogDescription": "A legal requirement that organizations must locate certain data in a specific geopolitical location (often called “data sovereignty”) and, if transferred or cop"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-loss",
+    "term": "data loss",
+    "slug": {
+      "current": "data-loss",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "theexposureofdatawhe_s7ic5di",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_1b1v2ho",
+            "text": "The exposure of data, whether sensitive or not, through either data theft or other means.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data loss - Data Security Glossary",
+      "description": "The exposure of data, whether sensitive or not, through either data theft or other means.",
+      "ogTitle": "data loss - Data Security Glossary",
+      "ogDescription": "The exposure of data, whether sensitive or not, through either data theft or other means."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-minimization",
+    "term": "data minimization",
+    "slug": {
+      "current": "data-minimization",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "aprinciplefromgdprar_bpwx8ln",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_q9l8kkf",
+            "text": "A principle from GDPR Article 5. Data minimization means that processing of personal data shall be adequate, relevant, and limited to what is necessary in relation to the purpose of the processing.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data minimization - Data Security Glossary",
+      "description": "A principle from GDPR Article 5. Data minimization means that processing of personal data shall be adequate, relevant, and limited to what is necessary in relat",
+      "ogTitle": "data minimization - Data Security Glossary",
+      "ogDescription": "A principle from GDPR Article 5. Data minimization means that processing of personal data shall be adequate, relevant, and limited to what is necessary in relat"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-processing",
+    "term": "data processing",
+    "slug": {
+      "current": "data-processing",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "underthegdprdataproc_gwe981p",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_4kgad0x",
+            "text": "Under the GDPR, data processing is any operation performed on personal data, including collection, storage, use, or disclosure. A data controller (for example, an organization) determines the purposes and means of processing personal data.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data processing - Data Security Glossary",
+      "description": "Under the GDPR, data processing is any operation performed on personal data, including collection, storage, use, or disclosure. A data controller (for example,",
+      "ogTitle": "data processing - Data Security Glossary",
+      "ogDescription": "Under the GDPR, data processing is any operation performed on personal data, including collection, storage, use, or disclosure. A data controller (for example,"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-processor",
+    "term": "data processor",
+    "slug": {
+      "current": "data-processor",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "underthegdpranorgani_fjeur2r",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_vh6riy5",
+            "text": "Under the GDPR, an organization may hire a third party to help it process data. The organization that possesses the data is called the data controller. The third party hired is called the data processor.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data processor - Data Security Glossary",
+      "description": "Under the GDPR, an organization may hire a third party to help it process data. The organization that possesses the data is called the data controller. The thir",
+      "ogTitle": "data processor - Data Security Glossary",
+      "ogDescription": "Under the GDPR, an organization may hire a third party to help it process data. The organization that possesses the data is called the data controller. The thir"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-protection",
+    "term": "data protection",
+    "slug": {
+      "current": "data-protection",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "innorthamericadatapr_egd2740",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_fffvo4j",
+            "text": "In North America, data protection ordinarily refers to data security: protecting the confidentiality, integrity, and availability of data. In the EU, data protection ordinarily refers to what North Americans call data privacy: the rights of people whose data is processed by organizations.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data protection - Data Security Glossary",
+      "description": "In North America, data protection ordinarily refers to data security: protecting the confidentiality, integrity, and availability of data. In the EU, data prote",
+      "ogTitle": "data protection - Data Security Glossary",
+      "ogDescription": "In North America, data protection ordinarily refers to data security: protecting the confidentiality, integrity, and availability of data. In the EU, data prote"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-protection-impact-assessment",
+    "term": "data protection impact assessment",
+    "slug": {
+      "current": "data-protection-impact-assessment",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "adpiaisawrittendocum_nyudkhk",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_ifh6h6h",
+            "text": "A DPIA is a written document that describes how data will be processed, for what reasons, the risks to the rights and freedoms of people whose data is processed, and the security measures to mitigate those risks. DPIAs might be required under the GDPR, CPRA, or other applicable data protection laws.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data protection impact assessment - Data Security Glossary",
+      "description": "A DPIA is a written document that describes how data will be processed, for what reasons, the risks to the rights and freedoms of people whose data is processed",
+      "ogTitle": "data protection impact assessment - Data Security Glossary",
+      "ogDescription": "A DPIA is a written document that describes how data will be processed, for what reasons, the risks to the rights and freedoms of people whose data is processed"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-protection-principles",
+    "term": "data protection principles",
+    "slug": {
+      "current": "data-protection-principles",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "asetofprinciplesthat_t6oa6iu",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_k2xao6f",
+            "text": "A set of principles that govern the use of personal data set forth in GDPR Article 5.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data protection principles - Data Security Glossary",
+      "description": "A set of principles that govern the use of personal data set forth in GDPR Article 5.",
+      "ogTitle": "data protection principles - Data Security Glossary",
+      "ogDescription": "A set of principles that govern the use of personal data set forth in GDPR Article 5."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-residency",
+    "term": "data residency",
+    "slug": {
+      "current": "data-residency",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "thephysicalandgeopol_pw3nvh8",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_lv0jc5o",
+            "text": "The physical and geopolitical location where data is stored, which might be a strategic decision. For example, data residency in some countries might benefit from their financial secrecy laws, whereas data residency in other countries might give that country’s government access to the data. Data residency can be informed by data localization laws.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data residency - Data Security Glossary",
+      "description": "The physical and geopolitical location where data is stored, which might be a strategic decision. For example, data residency in some countries might benefit fr",
+      "ogTitle": "data residency - Data Security Glossary",
+      "ogDescription": "The physical and geopolitical location where data is stored, which might be a strategic decision. For example, data residency in some countries might benefit fr"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-security-posture-management-dspm",
+    "term": "data security posture management (dspm)",
+    "slug": {
+      "current": "data-security-posture-management-dspm",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "softwarethatshowswhe_cwfq6aq",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_gmx376t",
+            "text": "Software that shows where sensitive data is, who has access to it, how it is being used, and how sensitive it is. Due to data sprawl in multi-cloud environments, not all DSPM software can keep pace with data sprawl and constant changes to access management, leading to blind spots. Frictionless DSPM software can analyze changes to data in real time.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data security posture management (dspm) - Data Security Glossary",
+      "description": "Software that shows where sensitive data is, who has access to it, how it is being used, and how sensitive it is. Due to data sprawl in multi-cloud environments",
+      "ogTitle": "data security posture management (dspm) - Data Security Glossary",
+      "ogDescription": "Software that shows where sensitive data is, who has access to it, how it is being used, and how sensitive it is. Due to data sprawl in multi-cloud environments"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-sprawl",
+    "term": "data sprawl",
+    "slug": {
+      "current": "data-sprawl",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anexponentialandofte_el84e88",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_szhp2qr",
+            "text": "An exponential and often uncontrolled increase in the amount of data that organizations create and store. For example, 90% of all data was generated in the last two years.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data sprawl - Data Security Glossary",
+      "description": "An exponential and often uncontrolled increase in the amount of data that organizations create and store. For example, 90% of all data was generated in the last",
+      "ogTitle": "data sprawl - Data Security Glossary",
+      "ogDescription": "An exponential and often uncontrolled increase in the amount of data that organizations create and store. For example, 90% of all data was generated in the last"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-store",
+    "term": "data store",
+    "slug": {
+      "current": "data-store",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anydatarepositorywhe_55m8fkt",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_cbvdd7v",
+            "text": "Any data repository, whether object, block, or file storage, or a database, data warehouse, or data lake, that allows for the retention of and access to data.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data store - Data Security Glossary",
+      "description": "Any data repository, whether object, block, or file storage, or a database, data warehouse, or data lake, that allows for the retention of and access to data.",
+      "ogTitle": "data store - Data Security Glossary",
+      "ogDescription": "Any data repository, whether object, block, or file storage, or a database, data warehouse, or data lake, that allows for the retention of and access to data."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-subject",
+    "term": "data subject",
+    "slug": {
+      "current": "data-subject",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anaturalpersonwhoisi_7d3fybt",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_xqdazkd",
+            "text": "A natural person who is identified or is identifiable, directly or indirectly, by reference to some data.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data subject - Data Security Glossary",
+      "description": "A natural person who is identified or is identifiable, directly or indirectly, by reference to some data.",
+      "ogTitle": "data subject - Data Security Glossary",
+      "ogDescription": "A natural person who is identified or is identifiable, directly or indirectly, by reference to some data."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-data-theft",
+    "term": "data theft",
+    "slug": {
+      "current": "data-theft",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "datalossthatoccursdu_d0moprh",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_7zsrlcr",
+            "text": "Data loss that occurs due to a malicious actor, as opposed to data loss that occurs due to a non-malicious misconfiguration or mistake.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "data theft - Data Security Glossary",
+      "description": "Data loss that occurs due to a malicious actor, as opposed to data loss that occurs due to a non-malicious misconfiguration or mistake.",
+      "ogTitle": "data theft - Data Security Glossary",
+      "ogDescription": "Data loss that occurs due to a malicious actor, as opposed to data loss that occurs due to a non-malicious misconfiguration or mistake."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-ddr",
+    "term": "ddr",
+    "slug": {
+      "current": "ddr",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anyacronymfordatadet_og4ova4",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_o6mmgz3",
+            "text": "Any acronym for data detection and response. DDR continuously analyzes data activities within an organization’s multi-cloud environment to detect anomalies, unauthorized access, and potential vulnerabilities in real time. DDR is the evolution of antivirus software (which only scans for virus signatures) and DLP software (which only enforces data limited policies in certain environments).",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "ddrfunctionalityisan_k7pkf75",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_zg3e2lh",
+            "text": "DDR functionality is an essential component of a DSPM solution.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "ddr - Data Security Glossary",
+      "description": "Any acronym for data detection and response. DDR continuously analyzes data activities within an organization’s multi-cloud environment to detect anomalies, una",
+      "ogTitle": "ddr - Data Security Glossary",
+      "ogDescription": "Any acronym for data detection and response. DDR continuously analyzes data activities within an organization’s multi-cloud environment to detect anomalies, una"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-dlp",
+    "term": "dlp",
+    "slug": {
+      "current": "dlp",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymfordataloss_ai4vrxy",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_fi42s1v",
+            "text": "An acronym for data loss prevention. DLP solutions have been superseded by DSPM solutions. An example of a DLP rule provided by a solution is: “If a Microsoft Excel spreadsheet contains US Social Security numbers, users will not be able to attach that spreadsheet file to a Microsoft Outlook email.” DLP is limited by the number of environments supported, the up-front labor required to identify and tag sensitive data, and the types of actions it can prevent.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "dlp - Data Security Glossary",
+      "description": "An acronym for data loss prevention. DLP solutions have been superseded by DSPM solutions. An example of a DLP rule provided by a solution is: “If a Microsoft E",
+      "ogTitle": "dlp - Data Security Glossary",
+      "ogDescription": "An acronym for data loss prevention. DLP solutions have been superseded by DSPM solutions. An example of a DLP rule provided by a solution is: “If a Microsoft E"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-dpa",
+    "term": "dpa",
+    "slug": {
+      "current": "dpa",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymfordataproc_u0bpbwt",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_vmvl78p",
+            "text": "An acronym for data processing agreement. A DPA is a written contract between a data controller and a data processor that it hires to process data it controls. If data is protected by the GDPR, then a DPA is required to hire the data processor.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "dpa - Data Security Glossary",
+      "description": "An acronym for data processing agreement. A DPA is a written contract between a data controller and a data processor that it hires to process data it controls.",
+      "ogTitle": "dpa - Data Security Glossary",
+      "ogDescription": "An acronym for data processing agreement. A DPA is a written contract between a data controller and a data processor that it hires to process data it controls."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-dpo",
+    "term": "dpo",
+    "slug": {
+      "current": "dpo",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymfordataprot_jvzuxph",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_ny137kh",
+            "text": "An acronym for Data Protection Officer, a role that is required by the GDPR for organizations that process data of people in the EU on a large scale.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "dpo - Data Security Glossary",
+      "description": "An acronym for Data Protection Officer, a role that is required by the GDPR for organizations that process data of people in the EU on a large scale.",
+      "ogTitle": "dpo - Data Security Glossary",
+      "ogDescription": "An acronym for Data Protection Officer, a role that is required by the GDPR for organizations that process data of people in the EU on a large scale."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-drm",
+    "term": "drm",
+    "slug": {
+      "current": "drm",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymfordigitalr_am0uhz3",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_76kujbf",
+            "text": "An acronym for digital rights management. DRM is the management of access to mass-distributed digital content, such as software, using encryption.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "drm - Data Security Glossary",
+      "description": "An acronym for digital rights management. DRM is the management of access to mass-distributed digital content, such as software, using encryption.",
+      "ogTitle": "drm - Data Security Glossary",
+      "ogDescription": "An acronym for digital rights management. DRM is the management of access to mass-distributed digital content, such as software, using encryption."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-encrypted-data",
+    "term": "encrypted data",
+    "slug": {
+      "current": "encrypted-data",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "cryptographictransfo_mxw2dci",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_x8vru6d",
+            "text": "Cryptographic transformation of data in plaintext into ciphertext to prevent the data from being read by anyone but intended recipients. Those possessing the encryption can decrypt and read the data.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "encrypted data - Data Security Glossary",
+      "description": "Cryptographic transformation of data in plaintext into ciphertext to prevent the data from being read by anyone but intended recipients. Those possessing the en",
+      "ogTitle": "encrypted data - Data Security Glossary",
+      "ogDescription": "Cryptographic transformation of data in plaintext into ciphertext to prevent the data from being read by anyone but intended recipients. Those possessing the en"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-eu-us-data-privacy-framework",
+    "term": "eu us data privacy framework",
+    "slug": {
+      "current": "eu-us-data-privacy-framework",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "adatatransferframewo_ums6ab3",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_1tpnp5s",
+            "text": "A data transfer framework that replaces the EU-US Privacy Shield. The European Commission declared that the EU-US Data Privacy Framework provided adequate protection for cross-border transfers in 2023.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "eu us data privacy framework - Data Security Glossary",
+      "description": "A data transfer framework that replaces the EU-US Privacy Shield. The European Commission declared that the EU-US Data Privacy Framework provided adequate prote",
+      "ogTitle": "eu us data privacy framework - Data Security Glossary",
+      "ogDescription": "A data transfer framework that replaces the EU-US Privacy Shield. The European Commission declared that the EU-US Data Privacy Framework provided adequate prote"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-european-data-protection-board",
+    "term": "european data protection board",
+    "slug": {
+      "current": "european-data-protection-board",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "aboardcomposedoftheh_6cx67qe",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_w6w0qhe",
+            "text": "A board composed of the heads of Europe’s national data protection bodies, it enforces data protection law at the national and cross-border levels.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "european data protection board - Data Security Glossary",
+      "description": "A board composed of the heads of Europe’s national data protection bodies, it enforces data protection law at the national and cross-border levels.",
+      "ogTitle": "european data protection board - Data Security Glossary",
+      "ogDescription": "A board composed of the heads of Europe’s national data protection bodies, it enforces data protection law at the national and cross-border levels."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-european-data-protection-supervisor",
+    "term": "european data protection supervisor",
+    "slug": {
+      "current": "european-data-protection-supervisor",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anauthoritythatmonit_23ahlzw",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_3uw50fl",
+            "text": "An authority that monitors EU institutions’ compliance with the GDPR.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "european data protection supervisor - Data Security Glossary",
+      "description": "An authority that monitors EU institutions’ compliance with the GDPR.",
+      "ogTitle": "european data protection supervisor - Data Security Glossary",
+      "ogDescription": "An authority that monitors EU institutions’ compliance with the GDPR."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-exact-matching",
+    "term": "exact matching",
+    "slug": {
+      "current": "exact-matching",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "a100similaritybetwee_v09fmnz",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_huwqwka",
+            "text": "A 100% similarity between the data class being sought and the data scanned.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "exact matching - Data Security Glossary",
+      "description": "A 100% similarity between the data class being sought and the data scanned.",
+      "ogTitle": "exact matching - Data Security Glossary",
+      "ogDescription": "A 100% similarity between the data class being sought and the data scanned."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-exfiltration",
+    "term": "exfiltration",
+    "slug": {
+      "current": "exfiltration",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "theunauthorizedtrans_5l358m0",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_b1qo7ha",
+            "text": "The unauthorized transfer of data from an IT system.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "exfiltration - Data Security Glossary",
+      "description": "The unauthorized transfer of data from an IT system.",
+      "ogTitle": "exfiltration - Data Security Glossary",
+      "ogDescription": "The unauthorized transfer of data from an IT system."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-false-positive",
+    "term": "false positive",
+    "slug": {
+      "current": "false-positive",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anerroneousresultfor_32edo6c",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_469uiiu",
+            "text": "An erroneous result. For example, a discovery and classification tool using regular expressions might mark every 9-digit sequence as a US Social Security number. However, US mailing ZIP+4 codes are also represented as 9-digit numbers. The solution might erroneously classify all ZIP+4 codes as Social Security numbers. All those classifications are false positives. The opposite of a false positive is a false negative. An example of a false negative is a US Social Security number that was not detected by the solution, even though it was a 9-digit sequence.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "false positive - Data Security Glossary",
+      "description": "An erroneous result. For example, a discovery and classification tool using regular expressions might mark every 9-digit sequence as a US Social Security number",
+      "ogTitle": "false positive - Data Security Glossary",
+      "ogDescription": "An erroneous result. For example, a discovery and classification tool using regular expressions might mark every 9-digit sequence as a US Social Security number"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-finra",
+    "term": "finra",
+    "slug": {
+      "current": "finra",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymfortheusfin_9wc1iwo",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_lnqxbx3",
+            "text": "An acronym for the US Financial Industry Regulatory Authority, which regulates brokers.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "finrahasbreachnotifi_1gftf3n",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_h3ws9yx",
+            "text": "FINRA has breach notification rules and enforcement powers related to cybersecurity incidents.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "finra - Data Security Glossary",
+      "description": "An acronym for the US Financial Industry Regulatory Authority, which regulates brokers.\n\nFINRA has breach notification rules and enforcement powers related to c",
+      "ogTitle": "finra - Data Security Glossary",
+      "ogDescription": "An acronym for the US Financial Industry Regulatory Authority, which regulates brokers.\n\nFINRA has breach notification rules and enforcement powers related to c"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-fuzzy-matching",
+    "term": "fuzzy matching",
+    "slug": {
+      "current": "fuzzy-matching",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "alessthan100similari_wx06oby",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_s9jtnjk",
+            "text": "A less-than-100% similarity between a data class sought and the data scanned.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "fuzzy matching - Data Security Glossary",
+      "description": "A less-than-100% similarity between a data class sought and the data scanned.",
+      "ogTitle": "fuzzy matching - Data Security Glossary",
+      "ogDescription": "A less-than-100% similarity between a data class sought and the data scanned."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-gdpr",
+    "term": "gdpr",
+    "slug": {
+      "current": "gdpr",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anabbreviationforthe_jzig2ef",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_tlxem2g",
+            "text": "An abbreviation for the EU’s General Data Protection Regulation, which was the first law to enumerate the rights of “data subjects” – natural persons in the EU whose data was collected and processed by organizations. The GDPR also imposes rules on “data controllers and processors” – the organizations with other people’s personal data. The GDPR requires organizations to notify their national data protection authority within 72 hours of a breach. Each violation can be punishable by fines of up to 10 million Euros or 2% of an organization’s entire annual global turnover (revenue), whichever is higher.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "fulltextgeneraldatap_wjhdqie",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_odwddao",
+            "text": "Full text: General Data Protection Regulation (GDPR)",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "gdpr - Data Security Glossary",
+      "description": "An abbreviation for the EU’s General Data Protection Regulation, which was the first law to enumerate the rights of “data subjects” – natural persons in the EU",
+      "ogTitle": "gdpr - Data Security Glossary",
+      "ogDescription": "An abbreviation for the EU’s General Data Protection Regulation, which was the first law to enumerate the rights of “data subjects” – natural persons in the EU"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-ghost-data",
+    "term": "ghost data",
+    "slug": {
+      "current": "ghost-data",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "secondarycopiessucha_lqpbv2h",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_1ssxddd",
+            "text": "Secondary copies (such as backups or snapshots) of primary resources that no longer exist. The organization’s IT team might have forgotten that the secondary copies still exist. Those secondary copies might no longer be monitored by the IT team, creating unnecessary storage costs and potential vulnerabilities for exploitation.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "ghost data - Data Security Glossary",
+      "description": "Secondary copies (such as backups or snapshots) of primary resources that no longer exist. The organization’s IT team might have forgotten that the secondary co",
+      "ogTitle": "ghost data - Data Security Glossary",
+      "ogDescription": "Secondary copies (such as backups or snapshots) of primary resources that no longer exist. The organization’s IT team might have forgotten that the secondary co"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-glba",
+    "term": "glba",
+    "slug": {
+      "current": "glba",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anabbreviationforthe_ai5gizq",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_3ghunio",
+            "text": "An abbreviation for the US Gramm-Leach-Bliley Act, which protects the nonpublic information on consumers obtained by financial services providers and is enforced by the Federal Trade Commission. The Gramm-Leach-Bliley Act applies not only to traditional lenders such as banks, it also applies to retailers, universities, auto dealerships and carmakers, and any other business that lends money to consumers. Each violation can be punishable by fines up to $100,000 per violation. Individuals in charge might be fined up to $10,000 per violation and subject to criminal prosecution and up to 5 years in prison.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "federalregisterpriva_60j5lss",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_23th2nm",
+            "text": "Federal Register: Privacy of Consumer Financial Information Rule Under the Gramm-Leach-Bliley Act (2021)",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "glba - Data Security Glossary",
+      "description": "An abbreviation for the US Gramm-Leach-Bliley Act, which protects the nonpublic information on consumers obtained by financial services providers and is enforce",
+      "ogTitle": "glba - Data Security Glossary",
+      "ogDescription": "An abbreviation for the US Gramm-Leach-Bliley Act, which protects the nonpublic information on consumers obtained by financial services providers and is enforce"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-health-breach-notification-rule",
+    "term": "health breach notification rule",
+    "slug": {
+      "current": "health-breach-notification-rule",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "aruleinhipaaintroduc_t9jr6xz",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_zsmx28f",
+            "text": "A rule in HIPAA, introduced by HITECH, that defines a reportable breach, and when to notify affected individuals, the media, and Health and Human Services. Breaches are subsequently investigated by the Health and Human Services Office of Civil Rights. Summary: Health and Human Services Breach Notification Rule List of: Breaches under investigation",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "health breach notification rule - Data Security Glossary",
+      "description": "A rule in HIPAA, introduced by HITECH, that defines a reportable breach, and when to notify affected individuals, the media, and Health and Human Services. Brea",
+      "ogTitle": "health breach notification rule - Data Security Glossary",
+      "ogDescription": "A rule in HIPAA, introduced by HITECH, that defines a reportable breach, and when to notify affected individuals, the media, and Health and Human Services. Brea"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-hipaa",
+    "term": "hipaa",
+    "slug": {
+      "current": "hipaa",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymfortheushea_7pukyjn",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_qekq69f",
+            "text": "An acronym for the US Health Insurance Portability and Accountability Act, which introduced a Security Rule and a Privacy Rule for health care providers, insurers, and companies doing business with them that access their patient data. HIPAA protects patient health information, abbreviated PHI.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "hipaa - Data Security Glossary",
+      "description": "An acronym for the US Health Insurance Portability and Accountability Act, which introduced a Security Rule and a Privacy Rule for health care providers, insure",
+      "ogTitle": "hipaa - Data Security Glossary",
+      "ogDescription": "An acronym for the US Health Insurance Portability and Accountability Act, which introduced a Security Rule and a Privacy Rule for health care providers, insure"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-hitech",
+    "term": "hitech",
+    "slug": {
+      "current": "hitech",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymfortheushea_7nx6gvz",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_aloi9nu",
+            "text": "An acronym for the US Health Information Technology for Economic and Clinical Health Act, which amended HIPAA by adding the health breach notification rule. HITECH also added a tiered list of fines and prison sentences for violations of the HIPAA privacy rule. They include up to 10 years of imprisonment for a HIPAA violation with the intent to sell, transfer, or use identifiable health information for commercial advantage, personal gain or malicious harm.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "hitech - Data Security Glossary",
+      "description": "An acronym for the US Health Information Technology for Economic and Clinical Health Act, which amended HIPAA by adding the health breach notification rule. HIT",
+      "ogTitle": "hitech - Data Security Glossary",
+      "ogDescription": "An acronym for the US Health Information Technology for Economic and Clinical Health Act, which amended HIPAA by adding the health breach notification rule. HIT"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-information-security-policy",
+    "term": "information security policy",
+    "slug": {
+      "current": "information-security-policy",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "arequiredpolicydocum_edhn1uv",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_9ep3kji",
+            "text": "A required policy document for multiple compliance certifications (such as SOC 2 and ISO 27001) that defines, at a high level, the who, what, where, why, and how an organization approaches its information security. Other policies are required to document specifics.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "information security policy - Data Security Glossary",
+      "description": "A required policy document for multiple compliance certifications (such as SOC 2 and ISO 27001) that defines, at a high level, the who, what, where, why, and ho",
+      "ogTitle": "information security policy - Data Security Glossary",
+      "ogDescription": "A required policy document for multiple compliance certifications (such as SOC 2 and ISO 27001) that defines, at a high level, the who, what, where, why, and ho"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-insider-threat",
+    "term": "insider threat",
+    "slug": {
+      "current": "insider-threat",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "acybersecurityriskth_5lkm8w2",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_bqzn50m",
+            "text": "A cybersecurity risk that has authorized access to data within an organization’s security perimeter. Examples include an employee, contractor, vendor, or connected third party application. A frictionless data security solution detects overprovisioned and improperly provisioned access to data, and well as unapproved data movement, in real time.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "insider threat - Data Security Glossary",
+      "description": "A cybersecurity risk that has authorized access to data within an organization’s security perimeter. Examples include an employee, contractor, vendor, or connec",
+      "ogTitle": "insider threat - Data Security Glossary",
+      "ogDescription": "A cybersecurity risk that has authorized access to data within an organization’s security perimeter. Examples include an employee, contractor, vendor, or connec"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-integrity",
+    "term": "integrity",
+    "slug": {
+      "current": "integrity",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "ensuringthatthedatai_q0qi0ie",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_am21l8c",
+            "text": "Ensuring that the data is authentic, and preventing the unauthorized mutilation or destruction of data. Integrity can be verified through techniques such as tracing the lineage of the data and identifying whether it was changed at any time, how it changed, and who changed it.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "integrity - Data Security Glossary",
+      "description": "Ensuring that the data is authentic, and preventing the unauthorized mutilation or destruction of data. Integrity can be verified through techniques such as tra",
+      "ogTitle": "integrity - Data Security Glossary",
+      "ogDescription": "Ensuring that the data is authentic, and preventing the unauthorized mutilation or destruction of data. Integrity can be verified through techniques such as tra"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-irm",
+    "term": "irm",
+    "slug": {
+      "current": "irm",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymforinformat_fu1qyi5",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_guec1rf",
+            "text": "An acronym for information rights management, which is a subset of DRM. IRM solutions encrypt documents and spreadsheets so that they are generally inaccessible, even if exfiltrated by a threat actor. However, a user specifically authorized by the IRM solution can access the secured document or spreadsheet.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "irm - Data Security Glossary",
+      "description": "An acronym for information rights management, which is a subset of DRM. IRM solutions encrypt documents and spreadsheets so that they are generally inaccessible",
+      "ogTitle": "irm - Data Security Glossary",
+      "ogDescription": "An acronym for information rights management, which is a subset of DRM. IRM solutions encrypt documents and spreadsheets so that they are generally inaccessible"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-iso-27001",
+    "term": "iso 27001",
+    "slug": {
+      "current": "iso-27001",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anindustryagnosticse_bblgv3f",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_dfzqyl4",
+            "text": "An industry-agnostic security standard that is popular in Europe. Organizations achieve certification through a third-party audit. Standards (behind paywall): ISO/IEC 27001:2022",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "iso 27001 - Data Security Glossary",
+      "description": "An industry-agnostic security standard that is popular in Europe. Organizations achieve certification through a third-party audit. Standards (behind paywall): I",
+      "ogTitle": "iso 27001 - Data Security Glossary",
+      "ogDescription": "An industry-agnostic security standard that is popular in Europe. Organizations achieve certification through a third-party audit. Standards (behind paywall): I"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-least-privilege",
+    "term": "least privilege",
+    "slug": {
+      "current": "least-privilege",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "asecurityprinciplere_lnpemub",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_jywvwyb",
+            "text": "A security principle requiring each entity (such as a user or third party application) be granted only the minimum amount of access to data that it needs to perform its function. Often, least privilege is enforced through quarterly audits, which might not detect a potential issue in time. A frictionless data security solution can detect a history of unused permissions and propose remediation.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "least privilege - Data Security Glossary",
+      "description": "A security principle requiring each entity (such as a user or third party application) be granted only the minimum amount of access to data that it needs to per",
+      "ogTitle": "least privilege - Data Security Glossary",
+      "ogDescription": "A security principle requiring each entity (such as a user or third party application) be granted only the minimum amount of access to data that it needs to per"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-legal-basis-for-processing",
+    "term": "legal basis for processing",
+    "slug": {
+      "current": "legal-basis-for-processing",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "areferencetogdprarti_ue3amgu",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_wfxty5k",
+            "text": "A reference to GDPR Article 6, which requires an organization to base its collection and use of data on 1 of 6 legal bases. The most common legal bases are performance of a contract and legitimate interests of the organization.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "legal basis for processing - Data Security Glossary",
+      "description": "A reference to GDPR Article 6, which requires an organization to base its collection and use of data on 1 of 6 legal bases. The most common legal bases are perf",
+      "ogTitle": "legal basis for processing - Data Security Glossary",
+      "ogDescription": "A reference to GDPR Article 6, which requires an organization to base its collection and use of data on 1 of 6 legal bases. The most common legal bases are perf"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-malconfiguration",
+    "term": "malconfiguration",
+    "slug": {
+      "current": "malconfiguration",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "adeliberatemisconfig_wt5vb3j",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_2xs41l2",
+            "text": "A deliberate misconfiguration made by a malicious actor, as opposed to an ordinary misconfiguration or mistake made by a person without malice.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "malconfiguration - Data Security Glossary",
+      "description": "A deliberate misconfiguration made by a malicious actor, as opposed to an ordinary misconfiguration or mistake made by a person without malice.",
+      "ogTitle": "malconfiguration - Data Security Glossary",
+      "ogDescription": "A deliberate misconfiguration made by a malicious actor, as opposed to an ordinary misconfiguration or mistake made by a person without malice."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-malware",
+    "term": "malware",
+    "slug": {
+      "current": "malware",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "softwareinsertedinto_z3kbzpc",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_i990lu2",
+            "text": "Software inserted into an IT environment, usually without the IT team’s knowledge, with the purpose of compromising the confidentiality, integrity, or availability of an organization’s data or otherwise disrupting the organization. Ransomware is a type of malware.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "malware - Data Security Glossary",
+      "description": "Software inserted into an IT environment, usually without the IT team’s knowledge, with the purpose of compromising the confidentiality, integrity, or availabil",
+      "ogTitle": "malware - Data Security Glossary",
+      "ogDescription": "Software inserted into an IT environment, usually without the IT team’s knowledge, with the purpose of compromising the confidentiality, integrity, or availabil"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-managed-database",
+    "term": "managed database",
+    "slug": {
+      "current": "managed-database",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "adatabaseservicewher_j210zjf",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_09ozz5q",
+            "text": "A database service where a third party (such as a public cloud or managed services provider) is responsible for the database’s security, availability, and operation. In exchange for paying a managed service fee, the organization’s IT team frees itself from database management tasks to work on driving business outcomes. Compare with an unmanaged data store.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "managed database - Data Security Glossary",
+      "description": "A database service where a third party (such as a public cloud or managed services provider) is responsible for the database’s security, availability, and opera",
+      "ogTitle": "managed database - Data Security Glossary",
+      "ogDescription": "A database service where a third party (such as a public cloud or managed services provider) is responsible for the database’s security, availability, and opera"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-masked-data",
+    "term": "masked data",
+    "slug": {
+      "current": "masked-data",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "previouslysensitived_9pc7zps",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_g9lf0uz",
+            "text": "Previously sensitive data has been replaced with similar but fictitious data, for example, by using a substitution algorithm. Masked data is used in environments where data should be realistic but not real.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "masked data - Data Security Glossary",
+      "description": "Previously sensitive data has been replaced with similar but fictitious data, for example, by using a substitution algorithm. Masked data is used in environment",
+      "ogTitle": "masked data - Data Security Glossary",
+      "ogDescription": "Previously sensitive data has been replaced with similar but fictitious data, for example, by using a substitution algorithm. Masked data is used in environment"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-metadata",
+    "term": "metadata",
+    "slug": {
+      "current": "metadata",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "adescriptionofdatath_nm44jt0",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_xzozqkt",
+            "text": "A description of data, that does not include the actual contents of the data. For example, a text file named customer_phone_numbers.txt contains fifty 10-digit phone numbers. An example of the data is any of the phone numbers. Examples of the metadata include: the file name, the file type, the file size in bytes, the times when the file was created and last modified, the number of rows in the file, the number of characters in each row, the type of characters in each row, and the fact that all of the rows have a similar set of characters.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "metadata - Data Security Glossary",
+      "description": "A description of data, that does not include the actual contents of the data. For example, a text file named customer_phone_numbers.txt contains fifty 10-digit",
+      "ogTitle": "metadata - Data Security Glossary",
+      "ogDescription": "A description of data, that does not include the actual contents of the data. For example, a text file named customer_phone_numbers.txt contains fifty 10-digit"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-mfa",
+    "term": "mfa",
+    "slug": {
+      "current": "mfa",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymformultifac_cj947zf",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_repkzi0",
+            "text": "An acronym for multi-factor authentication. Multi-factor authentication verifies a user is who they say they are by requiring them to provide two or more independent credentials, such as: something they know (such as a password), something they have (such as a security token or authenticator app), and something they are (such as a fingerprint).",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "mfa - Data Security Glossary",
+      "description": "An acronym for multi-factor authentication. Multi-factor authentication verifies a user is who they say they are by requiring them to provide two or more indepe",
+      "ogTitle": "mfa - Data Security Glossary",
+      "ogDescription": "An acronym for multi-factor authentication. Multi-factor authentication verifies a user is who they say they are by requiring them to provide two or more indepe"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-misconfiguration",
+    "term": "misconfiguration",
+    "slug": {
+      "current": "misconfiguration",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "themostcommoncauseof_eg6trun",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_wqzuty6",
+            "text": "The most common cause of cybersecurity incidents. Misconfiguration involves an IT team or user accidentally selecting a configuration that creates a vulnerability. A common example is an IT team configuring their Amazon S3 bucket to accept public traffic, when it contains sensitive information.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "misconfiguration - Data Security Glossary",
+      "description": "The most common cause of cybersecurity incidents. Misconfiguration involves an IT team or user accidentally selecting a configuration that creates a vulnerabili",
+      "ogTitle": "misconfiguration - Data Security Glossary",
+      "ogDescription": "The most common cause of cybersecurity incidents. Misconfiguration involves an IT team or user accidentally selecting a configuration that creates a vulnerabili"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-misplaced-data",
+    "term": "misplaced data",
+    "slug": {
+      "current": "misplaced-data",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "datathatisstoredinan_xs3d3fi",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_10p5bjc",
+            "text": "Data that is stored in an unapproved location. Common examples include: sensitive data stored in publicly accessible locations, sensitive data exfiltrated outside of the company’s data perimeter, and data about residents of one country located in another continent in violation of data localization rules. A frictionless data security solution can establish and enforce trust boundaries. It not only discovers previously misplaced data, but also detects activity that could potentially create misplaced data in real time.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "misplaced data - Data Security Glossary",
+      "description": "Data that is stored in an unapproved location. Common examples include: sensitive data stored in publicly accessible locations, sensitive data exfiltrated outsi",
+      "ogTitle": "misplaced data - Data Security Glossary",
+      "ogDescription": "Data that is stored in an unapproved location. Common examples include: sensitive data stored in publicly accessible locations, sensitive data exfiltrated outsi"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-negligence",
+    "term": "negligence",
+    "slug": {
+      "current": "negligence",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "groundsforafineorlaw_wgkgxza",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_sviqj4v",
+            "text": "Grounds for a fine or lawsuit. A complaint of negligence alleges that an organization had a duty to secure its data or follow relevant laws or industry standards, but failed to do so, and the failure caused harm to a stakeholder (such as customers or citizens whose sensitive data was disclosed, or shareholders who suffered a loss in corporate value).",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "negligence - Data Security Glossary",
+      "description": "Grounds for a fine or lawsuit. A complaint of negligence alleges that an organization had a duty to secure its data or follow relevant laws or industry standard",
+      "ogTitle": "negligence - Data Security Glossary",
+      "ogDescription": "Grounds for a fine or lawsuit. A complaint of negligence alleges that an organization had a duty to secure its data or follow relevant laws or industry standard"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-nist",
+    "term": "nist",
+    "slug": {
+      "current": "nist",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anabbreviationforthe_wtzxwv5",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_7tg3tca",
+            "text": "An abbreviation for the US National Institute of Standards and Technology. NIST is a government agency that promotes national innovation by advancing technology. For example, NIST publishes frameworks to help organizations understand and improve their management of cybersecurity risk.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "nist - Data Security Glossary",
+      "description": "An abbreviation for the US National Institute of Standards and Technology. NIST is a government agency that promotes national innovation by advancing technology",
+      "ogTitle": "nist - Data Security Glossary",
+      "ogDescription": "An abbreviation for the US National Institute of Standards and Technology. NIST is a government agency that promotes national innovation by advancing technology"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-notice-at-collection",
+    "term": "notice at collection",
+    "slug": {
+      "current": "notice-at-collection",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "accparequirementtogi_rwm83hl",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_6qvizph",
+            "text": "A CCPA requirement to give notice to consumers that: an organization is collecting information about them, the purposes of that collection, and the retention period.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "notice at collection - Data Security Glossary",
+      "description": "A CCPA requirement to give notice to consumers that: an organization is collecting information about them, the purposes of that collection, and the retention pe",
+      "ogTitle": "notice at collection - Data Security Glossary",
+      "ogDescription": "A CCPA requirement to give notice to consumers that: an organization is collecting information about them, the purposes of that collection, and the retention pe"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-npi",
+    "term": "npi",
+    "slug": {
+      "current": "npi",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anabbreviationfornon_nds9bn2",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_d6vfp9c",
+            "text": "An abbreviation for nonpublic personal information as defined by the GBLA. NPI is any personally identifiable financial information that a financial institution collects about an individual in connection with providing a financial product or service, unless that information is otherwise publicly available.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "npi - Data Security Glossary",
+      "description": "An abbreviation for nonpublic personal information as defined by the GBLA. NPI is any personally identifiable financial information that a financial institution",
+      "ogTitle": "npi - Data Security Glossary",
+      "ogDescription": "An abbreviation for nonpublic personal information as defined by the GBLA. NPI is any personally identifiable financial information that a financial institution"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-nydfs-cybersecurity-regulation",
+    "term": "nydfs cybersecurity regulation",
+    "slug": {
+      "current": "nydfs-cybersecurity-regulation",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "thenewyorkstatedepar_ioadsw2",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_it9bfvg",
+            "text": "The New York State Department of Financial Services (NYDFS) Cybersecurity Regulation covers any organization regulated by that department. It requires organizations to follow a regular schedule of reporting and conducting risk assessments, among other requirements. NYDFS requires notification within 72 hours after an incident. Past settlements for cybersecurity-related violations include fines in the millions of dollars. Summary: NYDFS Cybersecurity Resource Center",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "nydfs cybersecurity regulation - Data Security Glossary",
+      "description": "The New York State Department of Financial Services (NYDFS) Cybersecurity Regulation covers any organization regulated by that department. It requires organizat",
+      "ogTitle": "nydfs cybersecurity regulation - Data Security Glossary",
+      "ogDescription": "The New York State Department of Financial Services (NYDFS) Cybersecurity Regulation covers any organization regulated by that department. It requires organizat"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-obfuscated-data",
+    "term": "obfuscated data",
+    "slug": {
+      "current": "obfuscated-data",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "previouslysensitived_9l7g1wb",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_6rejs2j",
+            "text": "Previously sensitive data that has been “de-identified” through techniques such as masking, encryption, and/or tokenization to remove the PII. Obfuscated data exfiltrated as part of a security incident has no value to a threat actor.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "obfuscated data - Data Security Glossary",
+      "description": "Previously sensitive data that has been “de-identified” through techniques such as masking, encryption, and/or tokenization to remove the PII. Obfuscated data e",
+      "ogTitle": "obfuscated data - Data Security Glossary",
+      "ogDescription": "Previously sensitive data that has been “de-identified” through techniques such as masking, encryption, and/or tokenization to remove the PII. Obfuscated data e"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-opt-in",
+    "term": "opt in",
+    "slug": {
+      "current": "opt-in",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "ademonstrationofause_feelerk",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_1b68tk2",
+            "text": "A demonstration of a user’s affirmative consent, normally through an active choice (such as clicking a button labeled Accept).",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "opt in - Data Security Glossary",
+      "description": "A demonstration of a user’s affirmative consent, normally through an active choice (such as clicking a button labeled Accept).",
+      "ogTitle": "opt in - Data Security Glossary",
+      "ogDescription": "A demonstration of a user’s affirmative consent, normally through an active choice (such as clicking a button labeled Accept)."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-opt-out",
+    "term": "opt out",
+    "slug": {
+      "current": "opt-out",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "ademonstrationofause_7sgqtuq",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_v8tpkb1",
+            "text": "A demonstration of a user’s revocation of their consent, normally through an active choice (such as clicking a button labeled Unsubscribe).",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "opt out - Data Security Glossary",
+      "description": "A demonstration of a user’s revocation of their consent, normally through an active choice (such as clicking a button labeled Unsubscribe).",
+      "ogTitle": "opt out - Data Security Glossary",
+      "ogDescription": "A demonstration of a user’s revocation of their consent, normally through an active choice (such as clicking a button labeled Unsubscribe)."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-passive-data-collection",
+    "term": "passive data collection",
+    "slug": {
+      "current": "passive-data-collection",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "collectingdataabouta_zorl71e",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_13j9f1g",
+            "text": "Collecting data about a person or organization without their knowledge, such as crawling their public filings and social media accounts, and purchasing information about them from data brokers. Compare with activity data collection, which happens with the entity’s knowledge.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "passive data collection - Data Security Glossary",
+      "description": "Collecting data about a person or organization without their knowledge, such as crawling their public filings and social media accounts, and purchasing informat",
+      "ogTitle": "passive data collection - Data Security Glossary",
+      "ogDescription": "Collecting data about a person or organization without their knowledge, such as crawling their public filings and social media accounts, and purchasing informat"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-pci-dss",
+    "term": "pci dss",
+    "slug": {
+      "current": "pci-dss",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymforpaymentc_a8vycpr",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_053f3wl",
+            "text": "An acronym for Payment Card Industry Data Security Standard. PCI DSS is a set of security standards for organizations handling credit card data. Compliance is required by major credit card brands such as Visa and Mastercard. Organizations demonstrate compliance by completing third-party audits. Standards: PCI DSS",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "pci dss - Data Security Glossary",
+      "description": "An acronym for Payment Card Industry Data Security Standard. PCI DSS is a set of security standards for organizations handling credit card data. Compliance is r",
+      "ogTitle": "pci dss - Data Security Glossary",
+      "ogDescription": "An acronym for Payment Card Industry Data Security Standard. PCI DSS is a set of security standards for organizations handling credit card data. Compliance is r"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-phi",
+    "term": "phi",
+    "slug": {
+      "current": "phi",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymforprotecte_duad71q",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_u0nhyo5",
+            "text": "An acronym for protected health information, which is protected by HIPAA. PHI is any information that can identify an individual and was created, used, or disclosed in the course of providing a health care service. Not all medical data is PHI. For example, an employee file that contains medical data would ordinarily not be PHI, because most employers do not provide healthcare to employees.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "phi - Data Security Glossary",
+      "description": "An acronym for protected health information, which is protected by HIPAA. PHI is any information that can identify an individual and was created, used, or discl",
+      "ogTitle": "phi - Data Security Glossary",
+      "ogDescription": "An acronym for protected health information, which is protected by HIPAA. PHI is any information that can identify an individual and was created, used, or discl"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-pii",
+    "term": "pii",
+    "slug": {
+      "current": "pii",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anacronymforpersonal_bokj4yi",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_2jq9edu",
+            "text": "An acronym for personally identifiable information, originating from NIST. PII is any information that can be used to identify a person.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "pii - Data Security Glossary",
+      "description": "An acronym for personally identifiable information, originating from NIST. PII is any information that can be used to identify a person.",
+      "ogTitle": "pii - Data Security Glossary",
+      "ogDescription": "An acronym for personally identifiable information, originating from NIST. PII is any information that can be used to identify a person."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-purpose-limitation",
+    "term": "purpose limitation",
+    "slug": {
+      "current": "purpose-limitation",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "accparequirementthat_r4pmzm9",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_hkhrgwm",
+            "text": "A CCPA requirement that organizations limit their usage of consumer data to the purposes disclosed to the consumer at time of collection (unless the organization provides a subsequent notice to the consumer).",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "purpose limitation - Data Security Glossary",
+      "description": "A CCPA requirement that organizations limit their usage of consumer data to the purposes disclosed to the consumer at time of collection (unless the organizatio",
+      "ogTitle": "purpose limitation - Data Security Glossary",
+      "ogDescription": "A CCPA requirement that organizations limit their usage of consumer data to the purposes disclosed to the consumer at time of collection (unless the organizatio"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-ransomware",
+    "term": "ransomware",
+    "slug": {
+      "current": "ransomware",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "atypeofmaliciousatta_vswe7f7",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_v9eo399",
+            "text": "A type of malicious attack where threat actors gain access to an organization’s data and exert control over its data in some way (whether via encryption or threatened public release) unless the organization pays a ransom. Less than 50% of organizations that pay ransoms actually receive their data back. Therefore, organizations must invest in identification, protection, detection, and response solutions to protect their data.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "ransomware - Data Security Glossary",
+      "description": "A type of malicious attack where threat actors gain access to an organization’s data and exert control over its data in some way (whether via encryption or thre",
+      "ogTitle": "ransomware - Data Security Glossary",
+      "ogDescription": "A type of malicious attack where threat actors gain access to an organization’s data and exert control over its data in some way (whether via encryption or thre"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-retention",
+    "term": "retention",
+    "slug": {
+      "current": "retention",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "thelengthoftimeanorg_byyetm8",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_lct5m3a",
+            "text": "The length of time an organization retains different categories of data, which is often set by a data retention policy. Some regulations require indefinite retention of certain data (such as SEC Rule 17a-4’s requirement to preserve electronic records in a “non-erasable format”). Other regulations require the deletion of certain data (such as the GDPR’s “right to be forgotten”).",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "retention - Data Security Glossary",
+      "description": "The length of time an organization retains different categories of data, which is often set by a data retention policy. Some regulations require indefinite rete",
+      "ogTitle": "retention - Data Security Glossary",
+      "ogDescription": "The length of time an organization retains different categories of data, which is often set by a data retention policy. Some regulations require indefinite rete"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-right-of-access",
+    "term": "right of access",
+    "slug": {
+      "current": "right-of-access",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "arightestablishedbyg_7d1b04u",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_1tli0t1",
+            "text": "A right established by GDPR Article 15 for a person in the EU to ask an organization to provide the data they have about them.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "right of access - Data Security Glossary",
+      "description": "A right established by GDPR Article 15 for a person in the EU to ask an organization to provide the data they have about them.",
+      "ogTitle": "right of access - Data Security Glossary",
+      "ogDescription": "A right established by GDPR Article 15 for a person in the EU to ask an organization to provide the data they have about them."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-right-to-be-forgotten",
+    "term": "right to be forgotten",
+    "slug": {
+      "current": "right-to-be-forgotten",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "areferencetotheright_yk6k0ls",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_a5g8xfu",
+            "text": "A reference to the “right to erasure” established by GDPR Article 17 for a person to erase data about them in certain limited conditions.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "right to be forgotten - Data Security Glossary",
+      "description": "A reference to the “right to erasure” established by GDPR Article 17 for a person to erase data about them in certain limited conditions.",
+      "ogTitle": "right to be forgotten - Data Security Glossary",
+      "ogDescription": "A reference to the “right to erasure” established by GDPR Article 17 for a person to erase data about them in certain limited conditions."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-right-to-be-informed",
+    "term": "right to be informed",
+    "slug": {
+      "current": "right-to-be-informed",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "alegaldutyarisingfro_cjhjxim",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_alj45y3",
+            "text": "A legal duty arising from the GDPR, CCPA, and similar laws to inform people approached for data collection with basic information including who is collecting the information and for what purpose.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "right to be informed - Data Security Glossary",
+      "description": "A legal duty arising from the GDPR, CCPA, and similar laws to inform people approached for data collection with basic information including who is collecting th",
+      "ogTitle": "right to be informed - Data Security Glossary",
+      "ogDescription": "A legal duty arising from the GDPR, CCPA, and similar laws to inform people approached for data collection with basic information including who is collecting th"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-right-to-correct",
+    "term": "right to correct",
+    "slug": {
+      "current": "right-to-correct",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "areferencetotheright_v9e5s1k",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_ysty6d8",
+            "text": "A reference to the “right to rectification” established by GDPR Article 16 for a person to request an organization to provide a rectification of inaccurate data about them.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "right to correct - Data Security Glossary",
+      "description": "A reference to the “right to rectification” established by GDPR Article 16 for a person to request an organization to provide a rectification of inaccurate data",
+      "ogTitle": "right to correct - Data Security Glossary",
+      "ogDescription": "A reference to the “right to rectification” established by GDPR Article 16 for a person to request an organization to provide a rectification of inaccurate data"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-right-to-deletion",
+    "term": "right to deletion",
+    "slug": {
+      "current": "right-to-deletion",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "areferencetotheright_nedyurc",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_7ialz4v",
+            "text": "A reference to the “right to erasure” established by GDPR Article 17 for a person to erase data about them in certain limited conditions.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "right to deletion - Data Security Glossary",
+      "description": "A reference to the “right to erasure” established by GDPR Article 17 for a person to erase data about them in certain limited conditions.",
+      "ogTitle": "right to deletion - Data Security Glossary",
+      "ogDescription": "A reference to the “right to erasure” established by GDPR Article 17 for a person to erase data about them in certain limited conditions."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-risk-assessment",
+    "term": "risk assessment",
+    "slug": {
+      "current": "risk-assessment",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "acybersecurityriskas_mlngktb",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_uxpfli9",
+            "text": "A cybersecurity risk assessment identifies, estimates, and prioritizes risks to an organization’s IT systems. Regular risk assessments are required by certain laws and certifications.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "risk assessment - Data Security Glossary",
+      "description": "A cybersecurity risk assessment identifies, estimates, and prioritizes risks to an organization’s IT systems. Regular risk assessments are required by certain l",
+      "ogTitle": "risk assessment - Data Security Glossary",
+      "ogDescription": "A cybersecurity risk assessment identifies, estimates, and prioritizes risks to an organization’s IT systems. Regular risk assessments are required by certain l"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-sarbanes-oxley-act",
+    "term": "sarbanes oxley act",
+    "slug": {
+      "current": "sarbanes-oxley-act",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "auslawthatrequirespu_jy5oy0h",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_l9bgmzf",
+            "text": "A US law that requires publicly-traded companies to report on material risks enforced by the Securities and Exchange Commission (SEC). The SEC has increased its attention toward cybersecurity risks, including issuing a rule that material incidents must be disclosed within 4 business days.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "sarbanes oxley act - Data Security Glossary",
+      "description": "A US law that requires publicly-traded companies to report on material risks enforced by the Securities and Exchange Commission (SEC). The SEC has increased its",
+      "ogTitle": "sarbanes oxley act - Data Security Glossary",
+      "ogDescription": "A US law that requires publicly-traded companies to report on material risks enforced by the Securities and Exchange Commission (SEC). The SEC has increased its"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-sensitive-data",
+    "term": "sensitive data",
+    "slug": {
+      "current": "sensitive-data",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "seesensitiveinformat_ph1glnp",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_i3rbtl8",
+            "text": "See sensitive information.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "sensitive data - Data Security Glossary",
+      "description": "See sensitive information.",
+      "ogTitle": "sensitive data - Data Security Glossary",
+      "ogDescription": "See sensitive information."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-sensitive-data-discovery-and-classification",
+    "term": "sensitive data discovery and classification",
+    "slug": {
+      "current": "sensitive-data-discovery-and-classification",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "theautomatedormanual_n6yut69",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_1d8vtkd",
+            "text": "The automated or manual capability to scan a large volume of data to pinpoint exactly what data is sensitive, and why it is sensitive (e.g., what is its categorization, what is its classification, and which law protects it). Legacy discovery and classification tools use predefined regular expressions in the form of “nine digits equals a US Social Security number.” These regular expressions create many false positives (for example, many other types of data can be nine digits, including synthetic and test data). The volume of false positives causes many organizations to constantly re-tune their regular expressions before abandoning their discovery and classification efforts. Frictionless data discovery and classification solutions apply automated reasoning to learn the sensitivity of data as they scan. This means fewer false positives, along with insights that include intellectual property and trade secrets unique to the organization. Frictionless data discovery and classification is an essential component of a DSPM solution.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "sensitive data discovery and classification - Data Security Glossary",
+      "description": "The automated or manual capability to scan a large volume of data to pinpoint exactly what data is sensitive, and why it is sensitive (e.g., what is its categor",
+      "ogTitle": "sensitive data discovery and classification - Data Security Glossary",
+      "ogDescription": "The automated or manual capability to scan a large volume of data to pinpoint exactly what data is sensitive, and why it is sensitive (e.g., what is its categor"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-sensitive-information",
+    "term": "sensitive information",
+    "slug": {
+      "current": "sensitive-information",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "datathatiflostmisuse_gpd8eoc",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_8vskp9m",
+            "text": "Data that, if lost, misused, accessed without proper authorization, or mutilated, could adversely affect an organization’s interests, the conduct of its programs, or the privacy of its stakeholders. NIST originally defined “sensitive information” to refer to information that, if involved in an incident, could adversely affect the interest of the US or the conduct of its federal programs, or the privacy of federal employees.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "sensitive information - Data Security Glossary",
+      "description": "Data that, if lost, misused, accessed without proper authorization, or mutilated, could adversely affect an organization’s interests, the conduct of its program",
+      "ogTitle": "sensitive information - Data Security Glossary",
+      "ogDescription": "Data that, if lost, misused, accessed without proper authorization, or mutilated, could adversely affect an organization’s interests, the conduct of its program"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-sensitive-personal-information-data",
+    "term": "sensitive personal information/data",
+    "slug": {
+      "current": "sensitive-personal-information-data",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "listsofspecifictypes_2lqr3jj",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_elo31ke",
+            "text": "Lists of specific types of personally identifiable information that governments consider more sensitive than normal, and are subject to more restrictions. Examples of sensitive personal data (SPD) defined by the GDPR include political opinions and trade union membership. Examples of sensitive personal information (SPI) defined by the CCPA include financial account information and precise geolocation data.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "sensitive personal information/data - Data Security Glossary",
+      "description": "Lists of specific types of personally identifiable information that governments consider more sensitive than normal, and are subject to more restrictions. Examp",
+      "ogTitle": "sensitive personal information/data - Data Security Glossary",
+      "ogDescription": "Lists of specific types of personally identifiable information that governments consider more sensitive than normal, and are subject to more restrictions. Examp"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-shadow-it",
+    "term": "shadow it",
+    "slug": {
+      "current": "shadow-it",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anyitresourcenotappr_fxdgpxg",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_srs7sz7",
+            "text": "Any IT resource not approved by an organization’s IT team that members of the organization use to store or access the organization’s data. An example is an employee uploading the organization’s data to ChatGPT for help preparing a report (when the organization has not approved the use of ChatGPT).",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "shadow it - Data Security Glossary",
+      "description": "Any IT resource not approved by an organization’s IT team that members of the organization use to store or access the organization’s data. An example is an empl",
+      "ogTitle": "shadow it - Data Security Glossary",
+      "ogDescription": "Any IT resource not approved by an organization’s IT team that members of the organization use to store or access the organization’s data. An example is an empl"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-shadow-saas",
+    "term": "shadow saas",
+    "slug": {
+      "current": "shadow-saas",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anysoftwareasaservic_orq3vct",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_g300ybo",
+            "text": "Any software as a service that is not approved by an organization’s IT systems, but is connected to the organization’s data. An example is an employee logging onto their personal Microsoft OneDrive from their work laptop, which then automatically backs up data from their work laptop to OneDrive.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "shadow saas - Data Security Glossary",
+      "description": "Any software as a service that is not approved by an organization’s IT systems, but is connected to the organization’s data. An example is an employee logging o",
+      "ogTitle": "shadow saas - Data Security Glossary",
+      "ogDescription": "Any software as a service that is not approved by an organization’s IT systems, but is connected to the organization’s data. An example is an employee logging o"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-soc-2-service-organization-control-type-2",
+    "term": "soc 2 (service organization control type 2)",
+    "slug": {
+      "current": "soc-2-service-organization-control-type-2",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "acybersecurityframew_cdps1bb",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_qjr96ap",
+            "text": "A cybersecurity framework developed by the American Institute of Certified Public Accountants (AICPA) to help organizations protect customer data from unauthorized access and other threats. SOC 2 audits are voluntary and assess an organization’s controls around the Trust Services Criteria: Security, Availability, Processing Integrity, Confidentiality, and Privacy. Achieving SOC 2 compliance demonstrates a company’s commitment to data security and builds trust with customers.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "soc 2 (service organization control type 2) - Data Security Glossary",
+      "description": "A cybersecurity framework developed by the American Institute of Certified Public Accountants (AICPA) to help organizations protect customer data from unauthori",
+      "ogTitle": "soc 2 (service organization control type 2) - Data Security Glossary",
+      "ogDescription": "A cybersecurity framework developed by the American Institute of Certified Public Accountants (AICPA) to help organizations protect customer data from unauthori"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-sox",
+    "term": "sox",
+    "slug": {
+      "current": "sox",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "anabbreviationforthe_l7vno8n",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_y30vy1o",
+            "text": "An abbreviation for the Sarbanes-Oxley Act.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "sox - Data Security Glossary",
+      "description": "An abbreviation for the Sarbanes-Oxley Act.",
+      "ogTitle": "sox - Data Security Glossary",
+      "ogDescription": "An abbreviation for the Sarbanes-Oxley Act."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-stale-data",
+    "term": "stale data",
+    "slug": {
+      "current": "stale-data",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "datathatisoutdatedor_r26tbue",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_u1ad4op",
+            "text": "Data that is outdated or otherwise no longer needed by an organization but that continues to reside in storage. More than 50% of an organization’s data could be stale due to data sprawl. Stale data is expensive to store, and might be less frequently monitored, making it potentially vulnerable. Decisions accidentally based on stale data, particularly security-related data, could introduce additional risks.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "stale data - Data Security Glossary",
+      "description": "Data that is outdated or otherwise no longer needed by an organization but that continues to reside in storage. More than 50% of an organization’s data could be",
+      "ogTitle": "stale data - Data Security Glossary",
+      "ogDescription": "Data that is outdated or otherwise no longer needed by an organization but that continues to reside in storage. More than 50% of an organization’s data could be"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-structured-data",
+    "term": "structured data",
+    "slug": {
+      "current": "structured-data",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "datainastandardizedf_3tbkbfs",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_7550x0z",
+            "text": "Data in a standardized format. Each data element has the same or similar characteristics, such as rows in a SQL table.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "structured data - Data Security Glossary",
+      "description": "Data in a standardized format. Each data element has the same or similar characteristics, such as rows in a SQL table.",
+      "ogTitle": "structured data - Data Security Glossary",
+      "ogDescription": "Data in a standardized format. Each data element has the same or similar characteristics, such as rows in a SQL table."
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-tokenized-data",
+    "term": "tokenized data",
+    "slug": {
+      "current": "tokenized-data",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "previouslysensitived_omw2p5z",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_fzq1qhx",
+            "text": "Previously sensitive data that has been replaced with a unique token value. The token can be used to securely look up the original, sensitive data at any later time. Tokenization is a common practice in financial services and health care.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "tokenized data - Data Security Glossary",
+      "description": "Previously sensitive data that has been replaced with a unique token value. The token can be used to securely look up the original, sensitive data at any later",
+      "ogTitle": "tokenized data - Data Security Glossary",
+      "ogDescription": "Previously sensitive data that has been replaced with a unique token value. The token can be used to securely look up the original, sensitive data at any later"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-unmanaged-data-stores",
+    "term": "unmanaged data stores",
+    "slug": {
+      "current": "unmanaged-data-stores",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "adatastorethatanorga_pptwe73",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_rb4kgvh",
+            "text": "A data store that an organization’s IT team manages itself, and takes on the responsibility for foundational management tasks, including purchasing their own licenses, tuning performance, installing patches, and configuring and testing backups. An example on AWS would be an organization running their own database on the compute provided by Amazon EC2 and storage provided by Amazon EBS.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "unmanaged data stores - Data Security Glossary",
+      "description": "A data store that an organization’s IT team manages itself, and takes on the responsibility for foundational management tasks, including purchasing their own li",
+      "ogTitle": "unmanaged data stores - Data Security Glossary",
+      "ogDescription": "A data store that an organization’s IT team manages itself, and takes on the responsibility for foundational management tasks, including purchasing their own li"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-unstructured-data",
+    "term": "unstructured data",
+    "slug": {
+      "current": "unstructured-data",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "datainanunstructured_33r6tzk",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_71wwxlq",
+            "text": "Data in an unstructured format, where each data element can have different characteristics the the previous data element. An example is the contents of an Amazon S3 bucket, where documents, slides, images, and video are stored together.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "unstructured data - Data Security Glossary",
+      "description": "Data in an unstructured format, where each data element can have different characteristics the the previous data element. An example is the contents of an Amazo",
+      "ogTitle": "unstructured data - Data Security Glossary",
+      "ogDescription": "Data in an unstructured format, where each data element can have different characteristics the the previous data element. An example is the contents of an Amazo"
+    }
+  },
+  {
+    "_type": "glossaryItem",
+    "_id": "glossaryItem-vulnerability",
+    "term": "vulnerability",
+    "slug": {
+      "current": "vulnerability",
+      "_type": "slug"
+    },
+    "definition": [
+      {
+        "_type": "block",
+        "_key": "aweaknessinaninforma_g9scqb1",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "span_vxsft2p",
+            "text": "A weakness in an information system that could be exploited by a malicious actor. Common vulnerabilities include insecure configuration of cloud resources, over-permissive access granted to users and third party applications, and insecure secrets storage. A frictionless data security solution can detect and remediate common vulnerabilities including the ones mentioned.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "_type": "metadata",
+      "title": "vulnerability - Data Security Glossary",
+      "description": "A weakness in an information system that could be exploited by a malicious actor. Common vulnerabilities include insecure configuration of cloud resources, over",
+      "ogTitle": "vulnerability - Data Security Glossary",
+      "ogDescription": "A weakness in an information system that could be exploited by a malicious actor. Common vulnerabilities include insecure configuration of cloud resources, over"
+    }
+  }
+]

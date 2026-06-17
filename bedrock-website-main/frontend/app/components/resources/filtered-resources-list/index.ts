@@ -1,0 +1,1 @@
+export { FilteredResourcesList } from "./filtered-resources-list";

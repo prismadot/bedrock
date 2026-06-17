@@ -1,0 +1,6 @@
+*[_type == "solutionCategory" && slug.current == "technology"][0] {
+  _id,
+  title,
+  "hasPageBuilder": defined(pageBuilder),
+  "integrations": pageBuilder[_type == "integrationShowcase"][0].integrations[].title
+}

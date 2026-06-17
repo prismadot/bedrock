@@ -1,0 +1,1 @@
+export { ScrollBehaviorWrapper } from './scroll-behavior-wrapper';
